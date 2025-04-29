@@ -52,12 +52,14 @@ Coffre servant à stocker divers objets. (il est près du garage)
 
 | Grades |
 | --- |
-| Patron |
-| Sous-Direction |
-| Cadres |
-| Employés confirmés |
-| Employés |
-| Apprentis |
+| Patrons |
+| Adjoint(e) |
+| Superviseur Agricole |
+| Maraîcher(ère) |
+| Fermier(ère) |
+| Paysan(nne) |
+| Jardinier(ère) |
+| Stagiaire |
 
 </div>
 
