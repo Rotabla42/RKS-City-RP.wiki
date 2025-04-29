@@ -18,7 +18,7 @@
 
 <div dir="ltr" align="center">
 
-Ordinateur servant à la prise de service.
+Panneau servant à la prise de service.
 
 ![Panneau service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservice.png)
 
@@ -34,11 +34,11 @@ Shop d'entreprise.
 
 Coffre d'argent, servant à stocker l'argent des factures et ventes.
 
-![Coffre argent](https://i.imgur.com/bOtteQC.png)
+![Coffre argent](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffred'argententreprise.png)
 
-Coffre servant à stocker divers objets.
+Coffre servant à stocker divers objets. (il est près du garage)
 
-![Coffre items](https://i.imgur.com/NB5iEG0.png)
+![Coffre items](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1.png)
 
 </div>
 
