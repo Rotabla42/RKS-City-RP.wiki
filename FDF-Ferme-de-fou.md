@@ -122,13 +122,13 @@ Zones de culture :
 
 <div dir="ltr" align="center">
 
-Zone de Cuisine (bTarget sur le meuble)
+Zones de Cuisines (bTarget sur le meuble)
 
-![Zone de Cuisine 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine1.png)
+![Cuisine 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine1.png)
 
-![Zone de Cuisine 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine2.png)
+![Cuisine 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine2.png)
 
-![Zone de Cuisine 3](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Cuisine3.png)
+![Cuisine 3](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Cuisine3.png)
 
 Liste des jus à confectionner :
 
