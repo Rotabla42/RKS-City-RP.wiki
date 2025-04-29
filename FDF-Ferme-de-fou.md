@@ -115,47 +115,43 @@ Zones de culture :
 
 </div>
 
-### Jus de Fruits
+### Jus de Fruits & Plats 
 
-- Les jus sont préparés à partir des fruits cultivés sur la ferme.
-- Chaque recette nécessite des fruits spécifiques et produit un nombre variable d'items.
+- Les jus et plats sont préparés à partir des fruits et légumes cultivés sur la ferme.
+- Chaque recette nécessite des fruits et légumes spécifiques et produit un nombre variable d'items.
 
 <div dir="ltr" align="center">
 
-Zone de transformation des jus (bTarget sur le meuble)
+Zone de Cuisine (bTarget sur le meuble)
 
-![Zone transformation jus](https://i.imgur.com/wrBqQEl.png)
+![Zone de Cuisine 1 ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine1.png)
+![Zone de Cuisine 2 ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine2.png)
+![Zone de Cuisine 3 ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Cuisine3.png)
 
 Liste des jus à confectionner :
 
-| Fruits | Jus produit | Quantité par lot |
-| --- | --- | --- |
-| 4 Tomates | Jus de tomate frais | 2 bouteilles |
-| 4 Pommes | Jus de pomme bio | 2 bouteilles |
-| 4 Carottes | Jus détox | 2 bouteilles |
-| 6 fruits mélangés | Smoothie énergisant | 3 bouteilles |
+| Jus |
+| --- |
+| Jus de tomate frais |
+| Jus de pomme bio |
+| Jus détox |
+| Smoothie énergisant |
 
 </div>
 
 ### Plats Préparés
 
-- La cuisine permet de transformer les légumes en plats préparés.
-- Les plats nécessitent plusieurs ingrédients et sont très nutritifs.
-
-<div dir="ltr" align="center">
-
-Zone de transformation des plats (bTarget sur la cuisine)
-
-![Zone transformation plats](https://i.imgur.com/E7PbqIr.png)
-
 Liste des plats à confectionner :
 
-| Ingrédients | Plat produit |
-| --- | --- |
-| 2 Pommes de terre, 2 Carottes, 1 Oignon | Pot-au-feu végétarien |
-| 3 Tomates, 2 Laitues, 1 Concombre | Salade fraîcheur |
-| 2 Citrouilles, 1 Oignon, 1 Poivron | Soupe de citrouille |
-| 3 Maïs, 2 Poivrons, 1 Tomate | Chili végétarien |
+| Plat produit |
+| --- |
+| Jus de tomate frais |
+| Jus de pomme bio |
+| Jus détox |
+| Smoothie énergisant |
+
+- La cuisine permet de transformer les légumes en plats préparés.
+- Les plats nécessitent plusieurs ingrédients et sont très nutritifs.
 
 </div>
 
