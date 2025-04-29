@@ -26,7 +26,7 @@ Frigo pour le stockage des différents jus et produits finis.
 
 ![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1.png)
 
-![Frigo 2](![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1.png))
+![Frigo 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Frigo2.png)
 
 Shop d'entreprise.
 
