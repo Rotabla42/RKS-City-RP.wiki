@@ -4,7 +4,7 @@
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| ![Logo Ferme de Fou](https://static.wikia.nocookie.net/soz/images/9/95/Fdf_logo.png/revision/latest?cb=20240410133658&path-prefix=fr) | ![Batiment Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implatation.png) | ![Localisation Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisation2.png) |
+| ![Logo Ferme de Fou]() | ![Batiment Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implatation.png) | ![Localisation Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisation2.png) |
 
 </div>
 
