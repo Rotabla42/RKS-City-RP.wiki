@@ -20,15 +20,17 @@
 
 Ordinateur servant à la prise de service.
 
-![Ordi service](https://i.imgur.com/Uw9KztA.png)
+![Panneau service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservice.png)
 
 Frigo pour le stockage des différents jus et produits finis.
 
-![Frigo](https://i.imgur.com/pEBalEe.jpeg)
+![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1.png)
+
+![Frigo 2](![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1.png))
 
 Shop d'entreprise.
 
-![Shop d'entreprise](https://i.imgur.com/KzBuPEg.png)
+![Shop d'entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vendeurentreprise.png)
 
 Coffre d'argent, servant à stocker l'argent des factures et ventes.
 
