@@ -96,6 +96,12 @@ Zones de culture :
 
 | Semence | Icone |
 | --- | --- |
+| Graines de maïs | ![Graines de maïs](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/corn_seed.webp) |
+| Graines de tomates | ![Graines de tomates](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tomato_seed.webp) |
+| Graines de pommes de terre | ![Graines de PDT](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/potato_seed.webp) |
+| Graines de citrouille | ![Graines de citrouille](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/pumpkin_seed.webp) |
+| Graines de chou | ![Graines de chou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cabage_seed-1.webp) |
+
 
 </div>
 
