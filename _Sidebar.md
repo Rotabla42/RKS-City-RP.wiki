@@ -59,7 +59,7 @@
                 <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/BAUN-Bahama-Unicorn">Bahama Unicorn</a>
             </li>
             <li>
-                <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/Ferme-de-Fou">Ferme de Fou</a>
+                <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/FDF-Ferme-de-Fou"> FDF Ferme de fou </a>
             </li>
         </ul>
     </li>
