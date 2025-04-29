@@ -79,11 +79,11 @@ Zones de culture :
 
 | Zone | Type de culture |
 | --- | --- |
-| Zone Vertes | Champs |
-| Zone Blanche | Serres |
 | Zone Rouge | Pommiers |
 | Zone Orange | Orangers |
 | Zone Jaune | Citronniers |
+| Zone Verte | Champs |
+| Zone Blanche | Serres |
 
 </div>
 
