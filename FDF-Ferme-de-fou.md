@@ -111,14 +111,14 @@ Zones de culture :
 
 <div dir="ltr" align="center">
 
-![F3 menu](https://i.imgur.com/sxntDj4.png)
+![F3 menu](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/menuf3.png)
 
 </div>
 
 ### Jus de Fruits
 
 - Les jus sont préparés à partir des fruits cultivés sur la ferme.
-- Chaque recette nécessite des fruits spécifiques et produit un nombre variable de bouteilles.
+- Chaque recette nécessite des fruits spécifiques et produit un nombre variable d'items.
 
 <div dir="ltr" align="center">
 
