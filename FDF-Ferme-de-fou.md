@@ -224,8 +224,8 @@ Objets transformés :
 
 | Nom du véhicule | Code | Photo |
 | --- | --- | --- |
-| Tracteur | tractor2 | ![Tracteur](https://i.imgur.com/1Uk12sy.png) |
-| Camionnette de livraison | bison | ![Camionnette](https://i.imgur.com/047yXLh.png) |
-| Food Truck | taco | ![Food Truck](https://i.imgur.com/wk8iaCm.png) |
+| Tracteur | tractor2 | ![Tracteur](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tracteur.png) |
+| Camionnette de livraison | bison | ![Camionnette](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/benson.png) |
+
 
 </div>
