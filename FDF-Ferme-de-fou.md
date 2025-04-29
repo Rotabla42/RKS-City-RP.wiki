@@ -166,9 +166,13 @@ Liste des plats à confectionner :
 
 Zone de livraison (bTarget sur le PNJ)
 
-![Zone Livraison](https://i.imgur.com/8FhfeSE.png)
+![Zone Livraison 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente1.png)
 
-![Map livraison zone](https://i.imgur.com/CsyGFMY.png)
+![Map livraison zone 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente2.png)
+
+![Zone Livraison 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente3.png)
+
+![Map livraison zone 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente4.png)
 
 </div>
 
