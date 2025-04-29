@@ -38,7 +38,7 @@
                 <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/CM-Ch%C3%A2teau-Marius">Château Marius</a>
             </li>
             <li>
-                <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/Twitch-News">Twitch News</a>
+                <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/You-News">You News</a>
             </li>
             <li>
                 <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/FFS---Fight-For-Style">Fight For Style</a>
@@ -57,6 +57,9 @@
             </li>
             <li>
                 <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/BAUN-Bahama-Unicorn">Bahama Unicorn</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/Ferme-de-Fou">Ferme de Fou</a>
             </li>
         </ul>
     </li>
