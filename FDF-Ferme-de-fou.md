@@ -75,7 +75,7 @@ Coffre servant à stocker divers objets. (il est près du garage)
 
 Zones de culture :
 
-![Zone Cultures](https://i.imgur.com/z5p1IMI.png)
+![Zone Cultures](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Emplacementsdeschamps.png)
 
 | Zone | Type de culture | Produits |
 | --- | --- | --- |
