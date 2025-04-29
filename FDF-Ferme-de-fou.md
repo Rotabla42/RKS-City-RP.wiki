@@ -78,12 +78,12 @@ Zones de culture :
 ![Zone Cultures](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Emplacementsdeschamps.png)
 
 | Zone | Type de culture |
-| --- | --- | --- |
+| --- | --- |
 | Zone Vertes | Champs |
 | Zone Blanche | Serres |
 | Zone Rouge | Pommiers |
 | Zone Orange | Orangers |
-| Zone Jaune| Citronniers|
+| Zone Jaune | Citronniers |
 
 </div>
 
