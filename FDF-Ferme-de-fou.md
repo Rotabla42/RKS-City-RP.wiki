@@ -22,7 +22,7 @@ Ordinateur servant à la prise de service.
 
 ![Panneau service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservice.png)
 
-Frigo pour le stockage des différents jus et produits finis.
+Frigos pour le stockage des différents jus et produits finis.
 
 ![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1.png)
 
