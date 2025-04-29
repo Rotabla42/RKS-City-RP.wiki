@@ -94,13 +94,13 @@ Zones de culture :
 
 <div dir="ltr" align="center">
 
-| Semence | Temps de croissance | Icone |
-| --- | --- | --- |
-| Graines de maïs | 24 minutes | ![Graines de maïs](https://i.imgur.com/KYASHbl.png) |
-| Graines de tomates | 20 minutes | ![Graines de tomates](https://i.imgur.com/X3SrcBa.png) |
-| Graines de pommes de terre | 18 minutes | ![Graines de PDT](https://i.imgur.com/cJsXG3Q.png) |
-| Graines de citrouille | 30 minutes | ![Graines de citrouille](https://i.imgur.com/ykiKcXq.png) |
-| Graines de salade | 15 minutes | ![Graines de salade](https://i.imgur.com/k32MOu8.png) |
+| Semence | Icone |
+| --- | --- |
+| Graines de maïs | ![Graines de maïs](https://i.imgur.com/KYASHbl.png) |
+| Graines de tomates | ![Graines de tomates](https://i.imgur.com/X3SrcBa.png) |
+| Graines de pommes de terre | ![Graines de PDT](https://i.imgur.com/cJsXG3Q.png) |
+| Graines de citrouille | ![Graines de citrouille](https://i.imgur.com/ykiKcXq.png) |
+| Graines de salade | ![Graines de salade](https://i.imgur.com/k32MOu8.png) |
 
 </div>
 
