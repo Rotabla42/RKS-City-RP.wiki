@@ -1,0 +1,191 @@
+# - DMC DeMetal Company
+
+<div dir="ltr" align="center">
+
+| Logo | Bâtiment | Localisation |
+| --- | --- | --- |
+| ![Logo DMC](https://static.wikia.nocookie.net/soz/images/1/18/DMC_.png/revision/latest?cb=20220724014824&path-prefix=fr) | ![Batiment DMC](https://static.wikia.nocookie.net/soz/images/1/18/DMC_.png/revision/latest?cb=20220724014824&path-prefix=fr) | ![Localisation DMC](https://static.wikia.nocookie.net/soz/images/1/18/DMC_.png/revision/latest?cb=20220724014824&path-prefix=fr) |
+
+</div>
+
+## Description de l'entreprise
+
+- DMC DeMetal Company est la principale fonderie de l'île, spécialisée dans l'extraction, la transformation et la production d'objets métalliques.
+- L'entreprise exploite plusieurs mines autour de l'île pour extraire de l'aluminium, du cuivre, du fer et d'autres métaux précieux.
+- DMC fournit des composants métalliques essentiels à de nombreuses entreprises de la ville.
+
+## Infrastructure
+
+<div dir="ltr" align="center">
+
+Ordinateur servant à la prise de service.
+
+![Ordi service](https://i.imgur.com/Uw9KztA.png)
+
+Fonderie pour la transformation des minerais.
+
+![Fonderie](https://i.imgur.com/pEBalEe.jpeg)
+
+Shop d'entreprise.
+
+![Shop d'entreprise](https://i.imgur.com/KzBuPEg.png)
+
+Coffre d'argent, servant à stocker l'argent des factures et ventes.
+
+![Coffre argent](https://i.imgur.com/bOtteQC.png)
+
+Coffre servant à stocker divers objets.
+
+![Coffre items](https://i.imgur.com/NB5iEG0.png)
+
+</div>
+
+## Structures hiérarchiques
+
+- Les grades sont fixés par le patron de l'entreprise, ainsi que les salaires correspondants.
+
+<div dir="ltr" align="center">
+
+**Liste des grades, du plus gradé au moins gradé :**
+
+| Grades |
+| --- |
+| Patron |
+| Sous-Direction |
+| Chef Fondeur |
+| Mineur Senior |
+| Mineur |
+| Apprenti |
+
+</div>
+
+## Le travail
+
+### Extraction Minière
+
+- DMC exploite plusieurs mines autour de l'île pour l'extraction de différents minerais.
+- Chaque mine est spécialisée dans un type de minerai spécifique.
+- L'extraction se fait à l'aide de pioches et de foreuses industrielles.
+
+<div dir="ltr" align="center">
+
+Zones d'extraction :
+
+![Zone Mines](https://i.imgur.com/z5p1IMI.png)
+
+| Zone | Type de minerai | Produits |
+| --- | --- | --- |
+| Mine Nord | Fer | Minerai de fer brut |
+| Mine Est | Aluminium | Minerai d'aluminium brut |
+| Mine Sud | Cuivre | Minerai de cuivre brut |
+| Mine Ouest | Métaux précieux | Or, Argent, Platine |
+
+</div>
+
+### Processus de Fonderie
+
+- Les minerais bruts extraits des mines sont transportés vers la fonderie centrale.
+- Ils sont ensuite purifiés et transformés en lingots ou en composants selon les commandes.
+
+<div dir="ltr" align="center">
+
+| Minerai | Produit transformé | Icone |
+| --- | --- | --- |
+| Minerai de fer | Lingot de fer | ![Lingot de fer](https://i.imgur.com/KYASHbl.png) |
+| Minerai d'aluminium | Lingot d'aluminium | ![Lingot d'aluminium](https://i.imgur.com/X3SrcBa.png) |
+| Minerai de cuivre | Lingot de cuivre | ![Lingot de cuivre](https://i.imgur.com/cJsXG3Q.png) |
+| Minerai d'or | Lingot d'or | ![Lingot d'or](https://i.imgur.com/ykiKcXq.png) |
+
+</div>
+
+## Fabrication
+
+- DMC fabrique divers produits métalliques pour les entreprises de la ville.
+- Les commandes peuvent être passées directement à la fonderie ou via le menu F3.
+
+<div dir="ltr" align="center">
+
+![F3 menu](https://i.imgur.com/sxntDj4.png)
+
+</div>
+
+### Produits Fabriqués
+
+DMC fournit de nombreux composants métalliques aux entreprises de la ville :
+
+<div dir="ltr" align="center">
+
+| Produit | Client | Utilisation |
+| --- | --- | --- |
+| Cadres de fenêtres en aluminium | New Gahray | Construction de bâtiments |
+| Tuyaux en cuivre | Unexpected Power & Water | Infrastructure d'eau et d'électricité |
+| Plaques de protection en acier | STONK Security | Équipement de sécurité |
+| Blindage de véhicule | LSPD / BCSO | Renforcement des véhicules de patrouille |
+| Pièces de moteur en alliage | MTP | Réparation des véhicules de transport |
+| Outils agricoles en acier | FDF | Équipement agricole |
+| Ustensiles de cuisine | Château Marius | Matériel de cuisine professionnel |
+| Structures métalliques légères | BAUN | Infrastructure des clubs |
+| Éléments décoratifs en métal | FFS | Accessoires de mode |
+| Composants informatiques | You News | Équipement technique |
+
+</div>
+
+## Processus de Production
+
+- Le processus de production comprend plusieurs étapes :
+  1. Extraction des minerais dans les mines
+  2. Transport des minerais vers la fonderie
+  3. Fusion et purification des minerais
+  4. Moulage en lingots ou en composants
+  5. Usinage et finition des produits
+  6. Livraison aux clients
+
+## Véhicules
+
+<div dir="ltr" align="center">
+
+| Nom du véhicule | Code | Photo |
+| --- | --- | --- |
+| Dumper | Dump | ![Dumper](https://i.imgur.com/1Uk12sy.png) |
+| Camion de transport | Phantom | ![Phantom](https://i.imgur.com/1Uk12sy.png) |
+| Foreuse mobile | Bulldozer | ![Bulldozer](https://i.imgur.com/1Uk12sy.png) |
+
+</div>
+
+## Les Objets
+
+<div dir="ltr" align="center">
+
+Objets bruts:
+
+| Nom de L'objet | Description | Code admin |
+| --- | --- | --- |
+| Minerai de fer | Extrait de la mine Nord | iron_ore |
+| Minerai d'aluminium | Extrait de la mine Est | aluminum_ore |
+| Minerai de cuivre | Extrait de la mine Sud | copper_ore |
+| Minerai d'or | Extrait de la mine Ouest | gold_ore |
+| Minerai d'argent | Extrait de la mine Ouest | silver_ore |
+| Minerai de platine | Extrait de la mine Ouest | platinum_ore |
+| Pioche standard | Pour extraire les minerais communs | pickaxe |
+| Pioche renforcée | Pour extraire les minerais précieux | reinforced_pickaxe |
+| Foreuse manuelle | Accélère l'extraction | hand_drill |
+| Charbon | Utilisé dans les hauts fourneaux | coal |
+| Moule métallique | Pour créer des formes spécifiques | metal_mold |
+
+Objets transformés :
+
+| Nom de L'objet | Description | Code admin |
+| --- | --- | --- |
+| Lingot de fer | Produit à partir de minerai de fer | iron_ingot |
+| Lingot d'aluminium | Produit à partir de minerai d'aluminium | aluminum_ingot |
+| Lingot de cuivre | Produit à partir de minerai de cuivre | copper_ingot |
+| Lingot d'or | Produit à partir de minerai d'or | gold_ingot |
+| Lingot d'argent | Produit à partir de minerai d'argent | silver_ingot |
+| Lingot de platine | Produit à partir de minerai de platine | platinum_ingot |
+| Feuille d'aluminium | Produit à partir de lingots d'aluminium | aluminum_sheet |
+| Tuyau de cuivre | Produit à partir de lingots de cuivre | copper_pipe |
+| Plaque d'acier | Produit à partir de lingots de fer | steel_plate |
+| Fil métallique | Produit à partir de lingots divers | metal_wire |
+| Alliage spécial | Mélange de métaux pour applications spécifiques | special_alloy |
+
+</div>
