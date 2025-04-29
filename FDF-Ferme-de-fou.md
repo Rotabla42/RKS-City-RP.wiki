@@ -77,12 +77,13 @@ Zones de culture :
 
 ![Zone Cultures](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Emplacementsdeschamps.png)
 
-| Zone | Type de culture | Produits |
+| Zone | Type de culture |
 | --- | --- | --- |
-| Zone 1 | Céréales | Maïs, Blé |
-| Zone 2 | Légumes racines | Pommes de terre, Carottes |
-| Zone 3 | Légumes feuilles | Laitues, Choux |
-| Zone 4 | Fruits | Tomates, Citrouilles |
+| Zone Vertes | Champs |
+| Zone Blanche | Serres |
+| Zone Rouge | Pommiers |
+| Zone Orange | Orangers |
+| Zone Jaune| Citronniers|
 
 </div>
 
