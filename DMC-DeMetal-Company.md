@@ -143,7 +143,7 @@ DMC fournit de nombreux composants métalliques aux entreprises de la ville :
 
 ## Liste des caisses à revendre :
 
-- Vous pouvez revendre les minerait en trop au pnj du point de revente ( Menu F3)
+ Vous pouvez revendre les minerait en trop au pnj du point de revente ( Menu F3)
 
 <div dir="ltr" align="center">
 
