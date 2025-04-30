@@ -172,17 +172,18 @@ Objets bruts:
 
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
-| Minerai de fer | Extrait de la mine Nord | iron_ore |
-| Minerai d'aluminium | Extrait de la mine Est | aluminum_ore |
-| Minerai de cuivre | Extrait de la mine Sud | copper_ore |
-| Minerai d'or | Extrait de la mine Ouest | gold_ore |
-| Minerai d'argent | Extrait de la mine Ouest | silver_ore |
-| Minerai de platine | Extrait de la mine Ouest | platinum_ore |
-| Pioche standard | Pour extraire les minerais communs | pickaxe |
-| Pioche renforcée | Pour extraire les minerais précieux | reinforced_pickaxe |
-| Foreuse manuelle | Accélère l'extraction | hand_drill |
-| Charbon | Utilisé dans les hauts fourneaux | coal |
-| Moule métallique | Pour créer des formes spécifiques | metal_mold |
+| Fer brut | A faire fondre pour de jolis lingots brillants. | raw_iron |
+| Charbon brut | Noir, sale et poussiéreux. | raw_coal |
+| Aluminium brut | Le futur, pour sûr ! | raw_aluminium |
+| Pioche | Piochez ! Piochez ! | weapon_pickaxe |
+
+- Certificats :
+| Nom de L'objet | Description | Code admin |
+| --- | --- | --- |
+| Certificat de confection d'arme | Un certificat autorisant la création d'une arme. | weapon_certificate |
+| Certificat de confection de munitions | Un certificat autorisant la création de munitions. | ammo_certificate |
+| Certificat de confection d'utilitaire | Un certificat autorisant la création d'un utilitaire de police. | utilitary_certificate |
+
 
 Objets transformés :
 
@@ -191,14 +192,7 @@ Objets transformés :
 | Lingot de fer | Produit à partir de minerai de fer | iron_ingot |
 | Lingot d'aluminium | Produit à partir de minerai d'aluminium | aluminum_ingot |
 | Lingot de cuivre | Produit à partir de minerai de cuivre | copper_ingot |
-| Lingot d'or | Produit à partir de minerai d'or | gold_ingot |
-| Lingot d'argent | Produit à partir de minerai d'argent | silver_ingot |
-| Lingot de platine | Produit à partir de minerai de platine | platinum_ingot |
-| Feuille d'aluminium | Produit à partir de lingots d'aluminium | aluminum_sheet |
-| Tuyau de cuivre | Produit à partir de lingots de cuivre | copper_pipe |
-| Plaque d'acier | Produit à partir de lingots de fer | steel_plate |
-| Fil métallique | Produit à partir de lingots divers | metal_wire |
-| Alliage spécial | Mélange de métaux pour applications spécifiques | special_alloy |
+
 
 </div>
 
