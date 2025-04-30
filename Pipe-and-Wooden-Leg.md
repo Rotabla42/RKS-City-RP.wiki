@@ -6,7 +6,7 @@ En construction
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| <img src="https://i.imgur.com/4bWdf80.png" width="300"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implantationpawl.png" width="300"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisationmappawl.png" width="300"> |
+| <img src="https://i.imgur.com/4bWdf80.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implantationpawl.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisationmappawl.png" width="250"> |
 
 </div>
 
@@ -22,70 +22,57 @@ En construction
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3pawl.png" width="400">
 </div>
 
-- Une fois en service, les bûcherons peuvent accéder à différentes zones de coupe via le Menu F3.
-- Les employés peuvent abattre des arbres, les débiter et les transformer en produits finis.
+<div align="center">
+- Une fois en service, les bûcherons peuvent accéder à différentes zones de coupe via le Menu F3.<br>
+- Les employés peuvent abattre des arbres, les débiter et les transformer en produits finis.<br>
 - Le travail nécessite force physique et précision pour maximiser la qualité des produits.
+</div>
 
 
 ## Les points importants
 
-### Prise de service
 <div align="center">
+<h3>Prise de service</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/PrisedeservicePawl.png" width="400">
-</div>
 
-### Magasin entreprise
-<div align="center">
+<h3>Magasin entreprise</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisepawl.png" width="400">
-</div>
 
-### Coffre du patron
-<div align="center">
+<h3>Coffre du patron</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrepatronpawl.png" width="400">
-</div>
 
-### Coffre fort (Argent)
-<div align="center">
+<h3>Coffre fort (Argent)</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentpawl.png" width="400">
-</div>
 
-### Frigo 
-<div align="center">
+<h3>Frigo</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigopawl.png" width="400">
-</div>
 
-### Vestiaires 
-<div align="center">
+<h3>Vestiaires</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vestiairespawl.png" width="400">
-</div>
 
-### Traitement des bûches 
-<div align="center">
+<h3>Traitement des bûches</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/traitementdesbuchespawl.png" width="400">
-</div>
 
-### Stockage des planches 
-<div align="center">
+<h3>Stockage des planches</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockagedesplanchesaptraitementpawl.png" width="400">
-</div>
 
-### Emplacements de Fabrication 
-<div align="center">
+<h3>Emplacements de Fabrication</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/emplacementdefabricationpawl.png" width="400">
 </div>
 
+<div align="center">
+<h3>Zones de Coupe</h3>
 
-### Zones de Coupe
-
-- Plusieurs zones de coupe sont disponibles à travers l'île.
-- Chaque zone contient différentes essences d'arbres qui produisent des bois aux propriétés variées.
+- Plusieurs zones de coupe sont disponibles à travers l'île.<br>
+- Chaque zone contient différentes essences d'arbres qui produisent des bois aux propriétés variées.<br>
 - La régénération des zones de coupe est assurée par une politique de reboisement durable.
 
-### Atelier de Transformation
+<h3>Atelier de Transformation</h3>
 
-- L'atelier permet de transformer le bois brut en divers produits finis.
-- Différentes machines sont disponibles pour scier, raboter, découper et assembler les produits.
+- L'atelier permet de transformer le bois brut en divers produits finis.<br>
+- Différentes machines sont disponibles pour scier, raboter, découper et assembler les produits.<br>
 - Les employés peuvent y créer tous les produits fournis aux autres entreprises.
+</div>
 
 ## Produits et Fournitures
 
@@ -104,43 +91,42 @@ PAWL fournit de nombreuses entreprises de la ville :
 
 </div>
 
-## Processus de Production
+<div align="center">
+<h2>Processus de Production</h2>
 
-- Le processus de production comprend plusieurs étapes :
-  1. Abattage des arbres dans les zones désignées
-  2. Transport des troncs vers la scierie
-  3. Première transformation (sciage, écorçage)
-  4. Seconde transformation (selon les besoins spécifiques)
-  5. Assemblage et finition des produits
+- Le processus de production comprend plusieurs étapes :<br>
+  1. Abattage des arbres dans les zones désignées<br>
+  2. Transport des troncs vers la scierie<br>
+  3. Première transformation (sciage, écorçage)<br>
+  4. Seconde transformation (selon les besoins spécifiques)<br>
+  5. Assemblage et finition des produits<br>
   6. Livraison aux entreprises clientes
 
-## Sous-produits
+<h2>Sous-produits</h2>
 
-- Sciure de bois : récupérée par BlueBird (BB) pour recyclage
-- Écorces : utilisées pour la production de paillis
+- Sciure de bois : récupérée par BlueBird (BB) pour recyclage<br>
+- Écorces : utilisées pour la production de paillis<br>
 - Copeaux de bois : valorisés en combustible
 
-## Véhicules
+<h2>Véhicules</h2>
 
-<div align="center">
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/hauler1pawl.png" width="400">
-</div>
 
-**Camion de Bûcheron**
+<strong>Camion de Bûcheron</strong><br>
+<strong>Code du véhicule :</strong> <code>hauler1</code>
 
-**Code du véhicule :** `hauler1`
-
-
-- Ce véhicule permet de transporter les troncs des zones de coupe jusqu'à la scierie.
+<p>
+- Ce véhicule permet de transporter les troncs des zones de coupe jusqu'à la scierie.<br>
 - Il est équipé d'un système de chargement adapté aux lourdes charges.
+</p>
 
-<div align="center">
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/sadlerpawl.png" width="400">
-</div>
 
-**4x4 Forestier**
+<strong>4x4 Forestier</strong><br>
+<strong>Code du véhicule :</strong> <code>Sadler</code>
 
-**Code du véhicule :** `Sadler`
-
-- Ce véhicule tout-terrain permet d'accéder aux zones de coupe les plus difficiles.
+<p>
+- Ce véhicule tout-terrain permet d'accéder aux zones de coupe les plus difficiles.<br>
 - Il est adapté aux chemins forestiers et aux conditions difficiles.
+</p>
+</div>
