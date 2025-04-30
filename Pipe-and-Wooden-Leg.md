@@ -82,8 +82,8 @@ PAWL fournit de nombreuses entreprises de la ville :
 | Entreprise Cliente | Produits Fournis |
 | --- | --- |
 | Forces de l'Ordre (LSPD/BCSO) | Barrières de sécurité en bois |
-| Château Marius (CM) | Paniers repas en osier |
-| La Ferme de Fou | Paniers repas en osier |
+| Château Marius (CM) | Paniers repas en carton |
+| La Ferme de Fou | Paniers repas en carton |
 | ZKEA | Meubles en kit |
 | Toutes entreprises | Papier pour factures et documents |
 | LSMC | Attelles en bois sur prescription |
@@ -96,16 +96,14 @@ PAWL fournit de nombreuses entreprises de la ville :
 - Le processus de production comprend plusieurs étapes :<br>
   1. Abattage des arbres dans les zones désignées<br>
   2. Transport des troncs vers la scierie<br>
-  3. Première transformation (sciage, écorçage)<br>
-  4. Seconde transformation (selon les besoins spécifiques)<br>
-  5. Assemblage et finition des produits<br>
-  6. Livraison aux entreprises clientes
+  3. Transformation en planches<br>
+  4. Frabication d'objets à partir des planches<br>
+  5. Livraison aux entreprises clientes
+
 
 <h2>Sous-produits</h2>
 
 - Sciure de bois : récupérée par BlueBird (BB) pour recyclage<br>
-- Écorces : utilisées pour la production de paillis<br>
-- Copeaux de bois : valorisés en combustible
 
 <h2>Véhicules</h2>
 
