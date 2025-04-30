@@ -18,25 +18,37 @@
 
 <div dir="ltr" align="center">
 
-Ordinateur servant à la prise de service.
+Pointeuse servant à la prise de service.
 
-![Ordi service](https://i.imgur.com/Uw9KztA.png)
+![Pointeuse service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservicedmc.png)
 
-Fonderie pour la transformation des minerais.
+Convertisseur (Fonderie pour la transformation des minerais).
 
-![Fonderie](https://i.imgur.com/pEBalEe.jpeg)
+![Convertisseur ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/convertisseurdmc.png)
+
+incinerateur (pour la destruction d'objets).
+
+![incinerateur ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/incinerateurdmc.png)
 
 Shop d'entreprise.
 
-![Shop d'entreprise](https://i.imgur.com/KzBuPEg.png)
+![Shop d'entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisedmc.png)
 
 Coffre d'argent, servant à stocker l'argent des factures et ventes.
 
-![Coffre argent](https://i.imgur.com/bOtteQC.png)
+![Coffre argent](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentdmc.png)
+
+Coffre servant à stocker l'argent.
+
+![Coffre Argent](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentdmc.png)
 
 Coffre servant à stocker divers objets.
 
-![Coffre items](https://i.imgur.com/NB5iEG0.png)
+![Coffre items](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1dmc.png)
+
+Caisse à outils.
+
+![Caisse à outils](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/caisseoutilsdmc.png)
 
 </div>
 
@@ -61,51 +73,42 @@ Coffre servant à stocker divers objets.
 
 ## Le travail
 
-### Extraction Minière
+<div dir="ltr" align="center">
+
+## Menu F3
+
+- Vous pouvez afficher les mines via le menu entreprise.
+![F3 menu](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3dmc.png)
 
 - DMC exploite plusieurs mines autour de l'île pour l'extraction de différents minerais.
 - Chaque mine est spécialisée dans un type de minerai spécifique.
 - L'extraction se fait à l'aide de pioches et de foreuses industrielles.
 
-<div dir="ltr" align="center">
-
-Zones d'extraction :
-
-![Zone Mines](https://i.imgur.com/z5p1IMI.png)
-
-| Zone | Type de minerai | Produits |
-| --- | --- | --- |
-| Mine Nord | Fer | Minerai de fer brut |
-| Mine Est | Aluminium | Minerai d'aluminium brut |
-| Mine Sud | Cuivre | Minerai de cuivre brut |
-| Mine Ouest | Métaux précieux | Or, Argent, Platine |
-
-</div>
 
 ### Processus de Fonderie
 
-- Les minerais bruts extraits des mines sont transportés vers la fonderie centrale.
-- Ils sont ensuite purifiés et transformés en lingots ou en composants selon les commandes.
+- Les minerais bruts extraits des mines sont transportés vers la fonderie.
+- Ils sont ensuite fondus et transformés en lingots ou en composants selon les commandes.
+- Pour fondre les minerais, il faut atteindre la bonne température, chaque minerai fond à une température différente. Vous ne pouvez donc pas traiter tous les types de minerais en même temps.
 
 <div dir="ltr" align="center">
 
-| Minerai | Produit transformé | Icone |
-| --- | --- | --- |
-| Minerai de fer | Lingot de fer | ![Lingot de fer](https://i.imgur.com/KYASHbl.png) |
-| Minerai d'aluminium | Lingot d'aluminium | ![Lingot d'aluminium](https://i.imgur.com/X3SrcBa.png) |
-| Minerai de cuivre | Lingot de cuivre | ![Lingot de cuivre](https://i.imgur.com/cJsXG3Q.png) |
-| Minerai d'or | Lingot d'or | ![Lingot d'or](https://i.imgur.com/ykiKcXq.png) |
+
+| Produit | Ingrédients requis | Température | Production | Image |
+| --- | --- | --- | --- | --- |
+| Lingot de fer | 10 Minerai de fer + 20 Charbon | 1538°C | 2 Lingots | ![Lingot de fer](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/iron_ingot.webp) |
+| Lingot d'aluminium | 10 Minerai d'aluminium + 20 Charbon | 660°C | 2 Lingots | ![Lingot d'aluminium](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/aluminium_ingot.webp) |
+| Lingot d'acier | 10 Minerai de fer + 40 Charbon | 1250°C | 2 Lingots | ![Lingot d'acier](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/steel_ingot.webp) |
+| Lingot d'uranium d'Halloween | 10 Uranium brut d'Halloween | 1132°C | 2 Lingots | ![Lingot d'uranium](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/halloween_uranium_ingot.webp) |
+
 
 </div>
 
 ## Fabrication
 
-- DMC fabrique divers produits métalliques pour les entreprises de la ville.
-- Les commandes peuvent être passées directement à la fonderie ou via le menu F3.
+- DMC fabrique divers produits métalliques pour les entreprises de la ville des pièces de moteur de New Gahray (Bennys) aux armes des forces de l'ordre.
 
-<div dir="ltr" align="center">
 
-![F3 menu](https://i.imgur.com/sxntDj4.png)
 
 </div>
 
