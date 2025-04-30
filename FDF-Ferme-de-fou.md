@@ -134,7 +134,6 @@ Liste des jus à confectionner :
 
 ### Jus de Fruits
 
-| Jus |
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
 | Smoothie Fruité | Un tourbillon de fruits exotiques pour éveiller vos sens. | `smoothie_fruity` |
