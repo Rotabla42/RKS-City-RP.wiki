@@ -4,7 +4,7 @@
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/fdf-2.webp" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentfdf.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisation2.png" width="250"> |
+| <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/fdf-2.webp" width="150"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentfdf.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisation2.png" width="250"> |
 
 </div>
 
