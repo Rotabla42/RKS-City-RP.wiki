@@ -71,18 +71,21 @@ PAWL fournit de nombreuses entreprises de la ville :
 
 ## Véhicules
 
-![Photo Camion](https://i.imgur.com/a1Mdnru.jpeg)
+![Photo Camion](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/hauler1pawl.png)
 
 **Camion de Bûcheron**
 
-**Code du véhicule :** flatbed
+**Code du véhicule :** hauler1
+
 
 - Ce véhicule permet de transporter les troncs des zones de coupe jusqu'à la scierie.
 - Il est équipé d'un système de chargement adapté aux lourdes charges.
 
+![4x4 Forestier](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/sadlerpawl.png)
+
 **4x4 Forestier**
 
-**Code du véhicule :** Guardian
+**Code du véhicule :** Sadler
 
 - Ce véhicule tout-terrain permet d'accéder aux zones de coupe les plus difficiles.
 - Il est adapté aux chemins forestiers et aux conditions difficiles.
