@@ -1,4 +1,3 @@
-En construction 
 
 # - Pipe and Wooden Leg
 
@@ -6,7 +5,7 @@ En construction
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| <img src="https://i.imgur.com/4bWdf80.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implantationpawl.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisationmappawl.png" width="250"> |
+| <img src="https://i.imgur.com/4bWdf80.png" width="150"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implantationpawl.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisationmappawl.png" width="250"> |
 
 </div>
 
