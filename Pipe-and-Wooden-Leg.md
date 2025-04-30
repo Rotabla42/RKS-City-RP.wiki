@@ -25,13 +25,16 @@ En construction
 - Le travail nécessite force physique et précision pour maximiser la qualité des produits.
 
 
-### Les points importants
+## Les points importants
 
-## Prise de service
+### Prise de service
 ![prise de service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/PrisedeservicePawl.png)
 
-## Magasin entreprise
+### Magasin entreprise
 ![Magasin entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisepawl.png)
+
+### Coffre du patron
+![Coffre du patron](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrepatronpawl.png)
 
 ### Zones de Coupe
 
