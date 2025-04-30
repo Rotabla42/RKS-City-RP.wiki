@@ -67,14 +67,13 @@ Coffre servant à stocker divers objets. (il est près du garage)
 
 ## Le travail
 
-### Les Champs
+### Le menu F3
 
-- La Ferme de Fou dispose de plusieurs champs pour cultiver différents types de produits.
-- Les employés doivent labourer les champs avec le tracteur, semer les graines, puis entretenir les cultures.
-- L'arrosage et l'entretien régulier sont nécessaires pour obtenir des récoltes de qualité.
+- Via le menu F3 vous pouvez poser les items achetés dans le magasin d'entreprise pour préparer vos tournages.
+- Vous pouvez aussi y faire des annonces, elles apparaîtront au centre de l'écran des joueurs.
 
 
-![F3 menu](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/menuf3.png)
+![F3 menu](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3you.png)
 
 </div>
 
@@ -84,17 +83,6 @@ Coffre servant à stocker divers objets. (il est près du garage)
 </div>
 
 ## Livraisons et Ventes
-
-### Palettes
-Liste des palettes à revendre aux PNJ :
-
-| Nom de L'objet | Description | Code admin |
-| --- | --- | --- |
-| Palette de Légumes | Ils sont bien gros et bien mûrs ses légumes. | `vegetable_palette` |
-| Palette de Fruits | Les Fruits les plus frais de votre région. | `fruit_palette` |
-
-- La Ferme de Fou peut livrer ses produits à divers clients dans la ville.
-- Des points de vente directe sont également disponibles pour les particuliers.
 
 <div dir="ltr" align="center">
 
@@ -114,7 +102,7 @@ Zone de livraison (bTarget sur le PNJ)
 
 <div dir="ltr" align="center">
 
-Objets bruts:
+Objets:
 
 ### Graines
 Liste des graines disponibles :
@@ -127,19 +115,6 @@ Liste des graines disponibles :
 | Graine de chou | Le secret d'une tête de chou croquante. | `cabage_seed` |
 | Graine de citrouille | Une future lanterne d'Halloween. | `pumpkin_seed` |
 
-### Fruits et Légumes
-Liste des fruits et légumes récoltables :
-
-| Nom de L'objet | Description | Code admin |
-| --- | --- | --- |
-| Pomme fraîche | Tu veux une pomme ? | `apple` |
-| Orange fraîche | À peler, à déguster. | `orange` |
-| Citron fraîs | Idéal pour les cocktails. | `lemon` |
-| Pomme de terre fraîche | De quoi faire de belles frites. | `potato` |
-| Tomate fraîche | Très très juteuse. | `tomato` |
-| Maïs frais | Comme une envie de popcorn. | `corn` |
-| Chou frais | Il paraît que les enfants naissent dans les choux. | `cabage` |
-| Citrouille fraîche | On lui fait un sourire pour Halloween ? | `pumpkin_fresh` |
 
 </div>
 
