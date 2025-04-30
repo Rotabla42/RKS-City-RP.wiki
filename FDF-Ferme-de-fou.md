@@ -132,25 +132,40 @@ Zones de Cuisines (bTarget sur le meuble)
 
 Liste des jus à confectionner :
 
+### Jus de Fruits
+
 | Jus |
-| --- |
-| Jus de tomate frais |
-| Jus de pomme bio |
-| Jus détox |
-| Smoothie énergisant |
+| Nom de L'objet | Description | Code admin |
+| --- | --- | --- |
+| Smoothie Fruité | Un tourbillon de fruits exotiques pour éveiller vos sens. | `smoothie_fruity` |
+| Potage à la Citrouille | De quoi nous rappeler la soupe de nos grand-mères. | `pumpkin_potage` |
+| Jus de Pomme | Votre dose quotidienne de bonheur fruité. | `apple_juice_drink` |
+| Jus de Tomate | Un nectar rouge vif qui réveille vos papilles. | `tomato_juice` |
+| Jus d'Orange | La dose quotidienne de vitamine C ! | `orange_juice_drink` |
+| Multifruit | Une explosion de fruits ! (ça n'explose pas réellement) | `multifruit` |
+| Orangeade à la Citrouille | Une surprise acidulée, un délice automnal. | `pumpkin_lemonade` |
+| Tomato-Tonic | Un coup de pouce énergétique, un cocktail rafraîchissant. | `tomato_tonic` |
+| Choux Brouhaha | Un cocktail de choux qui secoue vos papilles. | `cabbage_chaos` |
+| Tomachou Fraîcheur | C'est vraiment bon du chou et de la tomate ? | `fresh_tomachou` |
 
 </div>
 
 ### Plats Préparés
 
-Liste des plats à confectionner :
-
-| Plat produit |
-| --- |
-| Jus de tomate frais |
-| Jus de pomme bio |
-| Jus détox |
-| Smoothie énergisant |
+| Nom de L'objet | Description | Code admin |
+| --- | --- | --- |
+| Salade de Fruit | Un jardin secret de saveurs dans chaque bouchée. | `fruit_salad` |
+| La Fête des Légumes | Une célébration haute en couleurs pour les amoureux de légumes. | `vegetable_festival` |
+| Pommes de Terres Sautées | Croustillantes à l'extérieur, fondantes à l'intérieur. | `fried_potatoes` |
+| Salade de Choux | Un mélange de choux croquants pour une fraîcheur irrésistible. | `cabbage_salad` |
+| Tomates Farcies | De belles tomates bien farcies comme il faut. | `stuffed_tomatoes` |
+| Maïs à la crème | Le maïs le plus tendre, nappé d'une crème onctueuse. | `creamed_corn` |
+| Cheesecake au citron | Un délicieux petit cheesecake au citron pour émerveiller vos papilles. | `lemon_cheesecake` |
+| Le Festin Champêtre | Chaque bouchée raconte une histoire de terroir. | `country_feast` |
+| La Réunion Potagère | Une réunion gourmande de légumes de saison. | `veggie_gathering` |
+| La Danse Végétarienne | Chaque bouchée est une pirouette de saveurs végétariennes. | `vegetable_dance` |
+| Symphonie de l'Automne | Une symphonie qui célèbre les couleurs et les saveurs de l'automne. | `autumn_symphony` |
+| Popcorn | Très peu de sucre... Très bon pour la santé... enfin surement | `popcorn` |
 
 - La cuisine permet de transformer les légumes en plats préparés.
 - Les plats nécessitent plusieurs ingrédients et sont très nutritifs.
