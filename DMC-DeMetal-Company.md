@@ -4,7 +4,7 @@
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| ![Logo DMC](https://static.wikia.nocookie.net/soz/images/1/18/DMC_.png/revision/latest?cb=20220724014824&path-prefix=fr) | ![Batiment DMC](https://static.wikia.nocookie.net/soz/images/1/18/DMC_.png/revision/latest?cb=20220724014824&path-prefix=fr) | ![Localisation DMC](https://static.wikia.nocookie.net/soz/images/1/18/DMC_.png/revision/latest?cb=20220724014824&path-prefix=fr) |
+| ![Logo DMC](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/dmc-Copie.webp) | ![Batiment DMC](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentdmc.png) | ![Localisation DMC](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/situationmapsdmc.png) |
 
 </div>
 
@@ -187,5 +187,16 @@ Objets transformés :
 | Plaque d'acier | Produit à partir de lingots de fer | steel_plate |
 | Fil métallique | Produit à partir de lingots divers | metal_wire |
 | Alliage spécial | Mélange de métaux pour applications spécifiques | special_alloy |
+
+</div>
+
+## Véhicules
+
+<div dir="ltr" align="center">
+
+| Nom du véhicule | Code | Photo |
+| --- | --- | --- |
+| Rubble | rubble | ![Dumper](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/rubble.png) |
+| Tipper | tipper | ![Phantom](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tipper.png) |
 
 </div>
