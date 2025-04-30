@@ -167,6 +167,7 @@ DMC fournit de nombreux composants métalliques aux entreprises de la ville :
 | Pioche | Piochez ! Piochez ! | weapon_pickaxe |
 
 - Certificats :
+
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
 | Certificat de confection d'arme | Un certificat autorisant la création d'une arme. | weapon_certificate |
