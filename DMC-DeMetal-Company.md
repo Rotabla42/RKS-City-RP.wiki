@@ -114,31 +114,44 @@ DMC fournit de nombreux composants métalliques aux entreprises de la ville :
 
 <div dir="ltr" align="center">
 
-| Produit | Client | Utilisation |
+
+## Liste des armes non létales pour les forces de l'ordre :
+
+| Nom de L'objet | Ingrédients requis | Code admin |
 | --- | --- | --- |
-| Cadres de fenêtres en aluminium | New Gahray | Construction de bâtiments |
-| Tuyaux en cuivre | Unexpected Power & Water | Infrastructure d'eau et d'électricité |
-| Plaques de protection en acier | STONK Security | Équipement de sécurité |
-| Blindage de véhicule | LSPD / BCSO | Renforcement des véhicules de patrouille |
-| Pièces de moteur en alliage | MTP | Réparation des véhicules de transport |
-| Outils agricoles en acier | FDF | Équipement agricole |
-| Ustensiles de cuisine | Château Marius | Matériel de cuisine professionnel |
-| Structures métalliques légères | BAUN | Infrastructure des clubs |
-| Éléments décoratifs en métal | FFS | Accessoires de mode |
-| Composants informatiques | You News | Équipement technique |
+| Lampe de poche | 1 Lingot d'aluminium + 1 Certificat d'arme (Lampe de poche) | weapon_flashlight |
+| Matraque | 1 Lingot de fer + 1 Certificat d'arme (Matraque) | weapon_nightstick |
+| Remington 870 Non létal | 2 Lingots de fer + 2 Lingots d'acier + 1 Certificat d'arme (Remington 870 Non lethal) | weapon_pumpshotgun |
+
+## Liste des armes à feu pour les forces de l'ordre :
+| Nom de L'objet | Ingrédients requis | Code admin |
+| --- | --- | --- |
+| Pistolet Mk II | 2 Lingots d'aluminium + 2 Lingots d'acier + 1 Certificat d'arme (Pistolet Mk II) | weapon_pistol_mk2 |
+| Revolver lourd Mk II | 2 Lingots de fer + 2 Lingots d'acier + 1 Certificat d'arme (Revolver lourd Mk II) | weapon_revolver_mk2 |
+| Mitraillette | 3 Lingots d'acier + 2 Lingots de fer + 3 Lingots d'aluminium + 1 Certificat d'arme (Mitraillette) | weapon_smg |
+| P90 GEN2 | 3 Lingots d'acier + 3 Lingots de fer + 2 Lingots d'aluminium + 1 Certificat d'arme (P90 GEN2) | weapon_assaultsmg |
+
+## Liste des pièces pour New Gahray :
+
+| Nom de L'objet | Ingrédients requis | Quantité produite | Code admin |
+| --- | --- | --- | --- |
+| Pièce de carrosserie | 1 Lingot de fer + 1 Lingot d'aluminium | 10 pièces | repair_part_body |
+| Pièce de moteur | 1 Lingot de fer + 1 Lingot d'acier | 10 pièces | repair_part_motor |
+| Réservoir de carburant | 1 Lingot d'aluminium + 1 Lingot d'acier | 10 pièces | repair_part_fuel_tank |
+| Pièce d'amélioration LS Custom | 1 Lingot d'aluminium + 1 Lingot de fer + 1 Lingot d'acier | 10 pièces | ls_custom_upgrade_part |
 
 </div>
 
-## Processus de Production
+## Liste des caisses à revendre :
 
-- Le processus de production comprend plusieurs étapes :
-  1. Extraction des minerais dans les mines
-  2. Transport des minerais vers la fonderie
-  3. Fusion et purification des minerais
-  4. Moulage en lingots ou en composants
-  5. Usinage et finition des produits
-  6. Livraison aux clients
+- Vous pouvez revendre les minerait en trop au pnj du point de revente ( Menu F3)
 
+| Nom de L'objet | Ingrédients requis | Code admin |
+| --- | --- | --- |
+| Caisse de Charbon | 180 Charbon brut | resell_box_coal |
+| Caisse de Fer | 12 Lingots de fer | resell_box_iron |
+| Caisse d'Aluminium | 12 Lingots d'aluminium | resell_box_aluminium |
+| Caisse d'Acier | 12 Lingots d'acier | resell_box_steel |
 ## Véhicules
 
 <div dir="ltr" align="center">
