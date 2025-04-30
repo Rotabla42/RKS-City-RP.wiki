@@ -173,6 +173,14 @@ Liste des jus à confectionner :
 
 ## Livraisons et Ventes
 
+### Palettes
+Liste des palettes à revendre aux PNJ :
+| Palettes |
+| Nom de L'objet | Description | Code admin |
+| --- | --- | --- |
+| Palette de Légumes | Ils sont bien gros et bien mûrs ses légumes. | `vegetable_palette` |
+| Palette de Fruits | Les Fruits les plus frais de votre région. | `fruit_palette` |
+
 - La Ferme de Fou peut livrer ses produits à divers clients dans la ville.
 - Des points de vente directe sont également disponibles pour les particuliers.
 
