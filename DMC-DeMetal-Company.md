@@ -59,11 +59,16 @@ Caisse à outils.
 | Grades |
 | --- |
 | Patron |
-| Sous-Direction |
-| Chef Fondeur |
-| Mineur Senior |
+| Directeur d'Exploitation |
+| Maître de la Fonderie |
+| Ingénieur Métallurgiste |
+| Chef d'Atelier |
+| Fondeur Expert |
+| Mineur Expert |
 | Mineur |
-| Apprenti |
+| Apprenti Fondeur |
+| Stagiaire Minier |
+
 
 </div>
 
