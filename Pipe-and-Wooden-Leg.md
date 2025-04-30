@@ -6,7 +6,7 @@ En construction
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| ![Logo PAWL](https://i.imgur.com/4bWdf80.png) | ![Batiment PAWL](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implantationpawl.png) | ![Localisation PAWL](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisationmappawl.png) |
+| <img src="https://i.imgur.com/4bWdf80.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implantationpawl.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisationmappawl.png" width="250"> |
 
 </div>
 
@@ -18,7 +18,7 @@ En construction
 
 ## Le Travail
 
-![Menu F3](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3pawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3pawl.png" width="400">
 
 - Une fois en service, les bûcherons peuvent accéder à différentes zones de coupe via le Menu F3.
 - Les employés peuvent abattre des arbres, les débiter et les transformer en produits finis.
@@ -28,31 +28,31 @@ En construction
 ## Les points importants
 
 ### Prise de service
-![prise de service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/PrisedeservicePawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/PrisedeservicePawl.png" width="400">
 
 ### Magasin entreprise
-![Magasin entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisepawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisepawl.png" width="400">
 
 ### Coffre du patron
-![Coffre du patron](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrepatronpawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrepatronpawl.png" width="400">
 
 ### Coffre fort (Argent)
-![Coffre fort](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentpawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentpawl.png" width="400">
 
 ### Frigo 
-![Frigo](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigopawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigopawl.png" width="400">
 
 ### Vestiaires 
-![Vestiaires](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vestiairespawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vestiairespawl.png" width="400">
 
 ### Traitement des bûches 
-![Vestiaires](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/traitementdesbuchespawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/traitementdesbuchespawl.png" width="400">
 
 ### Stockage des planches 
-![Stockage des planches](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockagedesplanchesaptraitementpawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockagedesplanchesaptraitementpawl.png" width="400">
 
 ### Emplacements de Fabrication 
-![Emplacements de Fabrication](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/emplacementdefabricationpawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/emplacementdefabricationpawl.png" width="400">
 
 
 ### Zones de Coupe
@@ -102,21 +102,21 @@ PAWL fournit de nombreuses entreprises de la ville :
 
 ## Véhicules
 
-![Photo Camion](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/hauler1pawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/hauler1pawl.png" width="400">
 
 **Camion de Bûcheron**
 
-**Code du véhicule :** hauler1
+**Code du véhicule :** `hauler1`
 
 
 - Ce véhicule permet de transporter les troncs des zones de coupe jusqu'à la scierie.
 - Il est équipé d'un système de chargement adapté aux lourdes charges.
 
-![4x4 Forestier](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/sadlerpawl.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/sadlerpawl.png" width="400">
 
 **4x4 Forestier**
 
-**Code du véhicule :** Sadler
+**Code du véhicule :** `Sadler`
 
 - Ce véhicule tout-terrain permet d'accéder aux zones de coupe les plus difficiles.
 - Il est adapté aux chemins forestiers et aux conditions difficiles.
