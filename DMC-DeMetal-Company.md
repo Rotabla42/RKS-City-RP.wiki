@@ -139,7 +139,7 @@ DMC fournit de nombreux composants métalliques aux entreprises de la ville :
 | Réservoir de carburant | 1 Lingot d'aluminium + 1 Lingot d'acier | 10 pièces | `repair_part_fuel_tank` |
 | Pièce d'amélioration LS Custom | 1 Lingot d'aluminium + 1 Lingot de fer + 1 Lingot d'acier | 10 pièces | `ls_custom_upgrade_part` |
 
-</div>
+<div dir="ltr" align="center">
 
 ## Liste des caisses à revendre :
 
