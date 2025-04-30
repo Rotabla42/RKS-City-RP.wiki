@@ -4,7 +4,7 @@
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/dmc-Copie.webp" width="200"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentdmc.png" width="200"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/situationmapsdmc.png" width="200"> |
+| <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/dmc-Copie.webp" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentdmc.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/situationmapsdmc.png" width="250"> |
 
 </div>
 
@@ -20,31 +20,31 @@
 
 Pointeuse servant à la prise de service.
 
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservicedmc.png" width="300">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservicedmc.png" width="400">
 
 Convertisseur (Fonderie pour la transformation des minerais).
 
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/convertisseurdmc.png" width="300">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/convertisseurdmc.png" width="400">
 
 incinerateur (pour la destruction d'objets).
 
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/incinerateurdmc.png" width="300">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/incinerateurdmc.png" width="400">
 
 Shop d'entreprise.
 
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisedmc.png" width="300">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisedmc.png" width="400">
 
 Coffre d'argent, servant à stocker l'argent des factures et ventes.
 
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentdmc.png" width="300">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentdmc.png" width="400">
 
 Coffre servant à stocker divers objets.
 
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1dmc.png" width="300">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1dmc.png" width="400">
 
 Caisse à outils.
 
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/caisseoutilsdmc.png" width="300">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/caisseoutilsdmc.png" width="400">
 
 </div>
 
@@ -74,7 +74,7 @@ Caisse à outils.
 ## Menu F3
 
 - Vous pouvez afficher les mines via le menu entreprise.
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3dmc.png" width="300">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3dmc.png" width="400">
 
 - DMC exploite plusieurs mines autour de l'île pour l'extraction de différents minerais.
 - Chaque mine est spécialisée dans un type de minerai spécifique.
@@ -92,10 +92,10 @@ Caisse à outils.
 
 | Produit | Ingrédients requis | Température | Production | Code admin | Image |
 | --- | --- | --- | --- | --- | --- |
-| Lingot de fer | 10 Minerai de fer + 20 Charbon | 1538°C | 2 Lingots | `iron_ingot` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/iron_ingot.webp" width="100"> |
-| Lingot d'aluminium | 10 Minerai d'aluminium + 20 Charbon | 660°C | 2 Lingots | `aluminium_ingot` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/aluminium_ingot.webp" width="100"> |
-| Lingot d'acier | 10 Minerai de fer + 40 Charbon | 1250°C | 2 Lingots | `steel_ingot` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/steel_ingot.webp" width="100"> |
-| Lingot d'uranium d'Halloween | 10 Uranium brut d'Halloween | 1132°C | 2 Lingots | `halloween_uranium_ingot` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/halloween_uranium_ingot.webp" width="100"> |
+| Lingot de fer | 10 Minerai de fer + 20 Charbon | 1538°C | 2 Lingots | `iron_ingot` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/iron_ingot.webp" width="120"> |
+| Lingot d'aluminium | 10 Minerai d'aluminium + 20 Charbon | 660°C | 2 Lingots | `aluminium_ingot` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/aluminium_ingot.webp" width="120"> |
+| Lingot d'acier | 10 Minerai de fer + 40 Charbon | 1250°C | 2 Lingots | `steel_ingot` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/steel_ingot.webp" width="120"> |
+| Lingot d'uranium d'Halloween | 10 Uranium brut d'Halloween | 1132°C | 2 Lingots | `halloween_uranium_ingot` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/halloween_uranium_ingot.webp" width="120"> |
 
 </div>
 
@@ -191,7 +191,7 @@ Objets transformés :
 
 | Nom du véhicule | Code | Photo |
 | --- | --- | --- |
-| Rubble | `rubble` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/rubble.png" width="200"> |
-| Tipper | `tipper` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tipper.png" width="200"> |
+| Rubble | `rubble` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/rubble.png" width="250"> |
+| Tipper | `tipper` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tipper.png" width="250"> |
 
 </div>
