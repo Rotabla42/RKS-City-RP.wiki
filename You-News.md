@@ -58,18 +58,20 @@ Coffre servant à stocker divers objets. (il est près du garage)
 
 | Grades |
 | --- |
-| Patrons |
-| Adjoint(e) |
-| Superviseur Agricole |
-| Maraîcher(ère) |
-| Fermier(ère) |
-| Paysan(nne) |
-| Jardinier(ère) |
+| Patron |
+| Directeur |
+| Relations publiques |
+| Ressources humaines |
+| Responsable d'édition |
+| Journaliste |
+| Chroniqueur |
 | Stagiaire |
 
 </div>
 
-## Le travail
+### Le travail
+
+
 
 ### Le menu F3
 
@@ -86,38 +88,33 @@ Coffre servant à stocker divers objets. (il est près du garage)
 
 </div>
 
-## Livraisons et Ventes
+## Livraisons de journaux
 
 <div dir="ltr" align="center">
 
-Zone de livraison (bTarget sur le PNJ)
+Lancez l'impression et la livraison de journaux (bTarget sur les bureaux)
 
-![Zone Livraison 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente1.png)
+![Livraison ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/farmyou.png)
 
-![Map livraison zone 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente2.png)
-
-![Zone Livraison 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente4.png)
-
-![Map livraison zone 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente3.png)
 
 </div>
 
-## Les Items de base
+## Équipement Presse
 
 <div dir="ltr" align="center">
 
-Objets:
-
-### Graines
-Liste des graines disponibles :
-
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
-| Graine de pomme de terre | Le début d'une grande histoire de patate. | `potato_seed` |
-| Graine de tomate | L'ingrédient des tomates les plus savoureuses. | `tomato_seed` |
-| Graine de maïs | De quoi faire pousser des épis de bonheur. | `corn_seed` |
-| Graine de chou | Le secret d'une tête de chou croquante. | `cabage_seed` |
-| Graine de citrouille | Une future lanterne d'Halloween. | `pumpkin_seed` |
+| Kit d'installation fond vert | Permet d'installer un fond vert pour les reportages. | `n_fix_greenscreen` |
+| Kit d'installation camera fixe | Permet d'installer une caméra fixe pour les studios et reportages. | `n_fix_camera` |
+| Kit d'installation lumière fixe | Permet d'installer un éclairage fixe pour les studios et reportages. | `n_fix_light` |
+| Kit d'installation micro fixe | Permet d'installer un micro fixe pour les studios et reportages. | `n_fix_mic` |
+| Caméra épaule | Caméra portable pour filmer vos reportages en extérieur. | `n_camera` |
+| Micro main | Microphone tenu à la main pour interviewer des personnes. | `n_mic` |
+| Micro perche | Microphone sur perche pour capter le son à distance. | `n_bmic` |
+| Carte de presse | Multipass | `press_card` |
+| Microphone | Poupipou, il est l'heure de CHANTER ! | `microphone` |
+| Twitch News | Journal officiel du réseau Twitch. | `armor` |
 
 
 </div>
