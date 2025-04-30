@@ -24,6 +24,15 @@ En construction
 - Les employés peuvent abattre des arbres, les débiter et les transformer en produits finis.
 - Le travail nécessite force physique et précision pour maximiser la qualité des produits.
 
+
+### Les points importants
+
+## Prise de service
+![prise de service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/PrisedeservicePawl.png)
+
+## Magasin entreprise
+![Magasin entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisepawl.png)
+
 ### Zones de Coupe
 
 - Plusieurs zones de coupe sont disponibles à travers l'île.
