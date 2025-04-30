@@ -4,7 +4,7 @@
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| ![Logo You News](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/you-news-Copie.webp) | ![Batiment Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batiment.png) | ![Localisation Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/emplacementcarte.png) |
+| ![Logo You News](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/you-news-Copie.webp) | ![Batiment Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentyou.png) | ![Localisation Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/emplacementcarte.png) |
 
 </div>
 
