@@ -198,7 +198,7 @@ Zone de livraison (bTarget sur le PNJ)
 
 </div>
 
-## Les Objets
+## Les Items de base
 
 <div dir="ltr" align="center">
 
