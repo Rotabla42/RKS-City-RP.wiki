@@ -4,7 +4,7 @@
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| ![Logo Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/fdf-2.webp) | ![Batiment Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentfdf.png) | ![Localisation Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisation2.png) |
+| <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/fdf-2.webp" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentfdf.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisation2.png" width="250"> |
 
 </div>
 
@@ -20,25 +20,25 @@
 
 Panneau servant à la prise de service.
 
-![Panneau service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservice.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservice.png" width="400">
 
 Frigos pour le stockage des différents jus et produits finis.
 
-![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1.png" width="400">
 
-![Frigo 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Frigo2.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Frigo2.png" width="400">
 
 Shop d'entreprise.
 
-![Shop d'entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vendeurentreprise.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vendeurentreprise.png" width="400">
 
 Coffre d'argent, servant à stocker l'argent des factures et ventes.
 
-![Coffre argent](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffred'argententreprise.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffred'argententreprise.png" width="400">
 
 Coffre servant à stocker divers objets. (il est près du garage)
 
-![Coffre items](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1.png" width="400">
 
 </div>
 
@@ -75,7 +75,7 @@ Coffre servant à stocker divers objets. (il est près du garage)
 
 Zones de culture :
 
-![Zone Cultures](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Emplacementsdeschamps.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Emplacementsdeschamps.png" width="400">
 
 | Zone | Type de culture |
 | --- | --- |
@@ -96,11 +96,11 @@ Zones de culture :
 
 | Semence | Icone |
 | --- | --- |
-| Graines de maïs | ![Graines de maïs](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/corn_seed2.webp) |
-| Graines de tomates | ![Graines de tomates](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tomato_seed2.webp) |
-| Graines de pommes de terre | ![Graines de PDT](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/potato_seed2.webp) |
-| Graines de citrouille | ![Graines de citrouille](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/pumpkin_seed2.webp) |
-| Graines de chou | ![Graines de chou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cabage_seed2.webp) |
+| Graines de maïs | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/corn_seed2.webp" width="120"> |
+| Graines de tomates | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tomato_seed2.webp" width="120"> |
+| Graines de pommes de terre | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/potato_seed2.webp" width="120"> |
+| Graines de citrouille | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/pumpkin_seed2.webp" width="120"> |
+| Graines de chou | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cabage_seed2.webp" width="120"> |
 
 
 </div>
@@ -111,7 +111,7 @@ Zones de culture :
 
 <div dir="ltr" align="center">
 
-![F3 menu](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/menuf3.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/menuf3.png" width="400">
 
 </div>
 
@@ -124,11 +124,11 @@ Zones de culture :
 
 Zones de Cuisines (bTarget sur le meuble)
 
-![Cuisine 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine1.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine1.png" width="400">
 
-![Cuisine 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine2.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisine2.png" width="400">
 
-![Cuisine 3](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Cuisine3.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Cuisine3.png" width="400">
 
 Liste des jus à confectionner :
 
@@ -188,13 +188,13 @@ Liste des palettes à revendre aux PNJ :
 
 Zone de livraison (bTarget sur le PNJ)
 
-![Zone Livraison 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente1.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente1.png" width="400">
 
-![Map livraison zone 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente2.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente2.png" width="400">
 
-![Zone Livraison 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente4.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente4.png" width="400">
 
-![Map livraison zone 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente3.png)
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/revente3.png" width="400">
 
 </div>
 
@@ -237,8 +237,8 @@ Liste des fruits et légumes récoltables :
 
 | Nom du véhicule | Code | Photo |
 | --- | --- | --- |
-| Tracteur | tractor2 | ![Tracteur](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tracteur.png) |
-| Camionnette de livraison | bison | ![Camionnette](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/benson.png) |
+| Tracteur | `tractor2` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tracteur.png" width="250"> |
+| Camionnette de livraison | `bison` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/benson.png" width="250"> |
 
 
 </div>
