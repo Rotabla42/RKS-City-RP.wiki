@@ -6,7 +6,7 @@ En construction
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| ![Logo PAWL](https://i.imgur.com/4bWdf80.png) | ![Batiment PAWL](https://i.imgur.com/4bWdf80.png) | ![Localisation PAWL](https://i.imgur.com/4bWdf80.png) |
+| ![Logo PAWL](https://i.imgur.com/4bWdf80.png) | ![Batiment PAWL](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/implantationpawl.png) | ![Localisation PAWL](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/localisationmappawl.png) |
 
 </div>
 
