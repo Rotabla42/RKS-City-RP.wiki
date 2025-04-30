@@ -38,10 +38,6 @@ Coffre d'argent, servant à stocker l'argent des factures et ventes.
 
 ![Coffre argent](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentdmc.png)
 
-Coffre servant à stocker l'argent.
-
-![Coffre Argent](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentdmc.png)
-
 Coffre servant à stocker divers objets.
 
 ![Coffre items](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1dmc.png)
