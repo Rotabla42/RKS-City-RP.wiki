@@ -166,7 +166,7 @@ DMC fournit de nombreux composants métalliques aux entreprises de la ville :
 | Aluminium brut | Le futur, pour sûr ! | raw_aluminium |
 | Pioche | Piochez ! Piochez ! | weapon_pickaxe |
 
-- Certificats :
+Certificats :
 
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
