@@ -237,8 +237,8 @@ Liste des fruits et légumes récoltables :
 
 | Nom du véhicule | Code | Photo |
 | --- | --- | --- |
-| Tracteur | tractor2 | ![Tracteur](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/tracteur.png) |
-| Camionnette de livraison | bison | ![Camionnette](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/benson.png) |
+| Van | newsvan | ![Van](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vanyou.png) |
+| Hélico | frogger3 | ![Hélico](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/froggeryou.png) |
 
 
 </div>
