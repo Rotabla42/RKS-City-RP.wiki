@@ -90,13 +90,12 @@ Caisse à outils.
 <div dir="ltr" align="center">
 
 
-| Produit | Ingrédients requis | Température | Production | Image |
-| --- | --- | --- | --- | --- |
-| Lingot de fer | 10 Minerai de fer + 20 Charbon | 1538°C | 2 Lingots | ![Lingot de fer](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/iron_ingot.webp) |
-| Lingot d'aluminium | 10 Minerai d'aluminium + 20 Charbon | 660°C | 2 Lingots | ![Lingot d'aluminium](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/aluminium_ingot.webp) |
-| Lingot d'acier | 10 Minerai de fer + 40 Charbon | 1250°C | 2 Lingots | ![Lingot d'acier](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/steel_ingot.webp) |
-| Lingot d'uranium d'Halloween | 10 Uranium brut d'Halloween | 1132°C | 2 Lingots | ![Lingot d'uranium](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/halloween_uranium_ingot.webp) |
-
+| Produit | Ingrédients requis | Température | Production | Code admin | Image |
+| --- |
+| Lingot de fer | 10 Minerai de fer + 20 Charbon | 1538°C | 2 Lingots | `iron_ingot` | ![Lingot de fer](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/iron_ingot.webp) |
+| Lingot d'aluminium | 10 Minerai d'aluminium + 20 Charbon | 660°C | 2 Lingots | `aluminium_ingot` | ![Lingot d'aluminium](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/aluminium_ingot.webp) |
+| Lingot d'acier | 10 Minerai de fer + 40 Charbon | 1250°C | 2 Lingots | `steel_ingot` | ![Lingot d'acier](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/steel_ingot.webp) |
+| Lingot d'uranium d'Halloween | 10 Uranium brut d'Halloween | 1132°C | 2 Lingots | `halloween_uranium_ingot` | ![Lingot d'uranium](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/halloween_uranium_ingot.webp) |
 
 </div>
 
