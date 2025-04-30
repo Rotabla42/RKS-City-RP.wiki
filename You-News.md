@@ -22,6 +22,10 @@ Arcade servant à la prise de service.
 
 ![Arcade service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeserviceyou.png)
 
+Vestiaires pour choisir votre tenue.
+
+![Vestiaires](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vestiaireyou.png)
+
 Frigos pour le stockage des différents jus et produits finis.
 
 ![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigoyou.png)
