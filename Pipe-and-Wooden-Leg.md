@@ -18,7 +18,7 @@ En construction
 
 ## Le Travail
 
-![Menu F3](https://i.imgur.com/J7XWv2H.jpeg)
+![Menu F3](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3pawl.png)
 
 - Une fois en service, les bûcherons peuvent accéder à différentes zones de coupe via le Menu F3.
 - Les employés peuvent abattre des arbres, les débiter et les transformer en produits finis.
