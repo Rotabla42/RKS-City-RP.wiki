@@ -18,9 +18,9 @@
 
 <div dir="ltr" align="center">
 
-Panneau servant à la prise de service.
+Arcade servant à la prise de service.
 
-![Panneau service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservice.png)
+![Arcade service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeserviceyou.png)
 
 Frigos pour le stockage des différents jus et produits finis.
 
