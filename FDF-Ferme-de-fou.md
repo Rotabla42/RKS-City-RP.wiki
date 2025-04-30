@@ -206,9 +206,9 @@ Objets bruts:
 
 ### Graines
 Liste des graines disponibles :
-| Graines |
+
 | Nom de L'objet | Description | Code admin |
-| --- |
+| --- | --- | --- |
 | Graine de pomme de terre | Le début d'une grande histoire de patate. | `potato_seed` |
 | Graine de tomate | L'ingrédient des tomates les plus savoureuses. | `tomato_seed` |
 | Graine de maïs | De quoi faire pousser des épis de bonheur. | `corn_seed` |
@@ -217,9 +217,9 @@ Liste des graines disponibles :
 
 ### Fruits et Légumes
 Liste des fruits et légumes récoltables :
-| Fruits et Légumes |
+
 | Nom de L'objet | Description | Code admin |
-| --- |
+| --- | --- | --- |
 | Pomme fraîche | Tu veux une pomme ? | `apple` |
 | Orange fraîche | À peler, à déguster. | `orange` |
 | Citron fraîs | Idéal pour les cocktails. | `lemon` |
