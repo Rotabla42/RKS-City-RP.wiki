@@ -145,6 +145,8 @@ DMC fournit de nombreux composants métalliques aux entreprises de la ville :
 
 - Vous pouvez revendre les minerait en trop au pnj du point de revente ( Menu F3)
 
+<div dir="ltr" align="center">
+
 | Nom de L'objet | Ingrédients requis | Code admin |
 | --- | --- | --- |
 | Caisse de Charbon | 180 Charbon brut | `resell_box_coal` |
