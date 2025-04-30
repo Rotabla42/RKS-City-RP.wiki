@@ -39,8 +39,21 @@ En construction
 ### Coffre fort (Argent)
 ![Coffre fort](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentpawl.png)
 
+### Frigo 
+![Frigo](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigopawl.png)
+
 ### Vestiaires 
 ![Vestiaires](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vestiairespawl.png)
+
+### Traitement des bûches 
+![Vestiaires](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/traitementdesbuchespawl.png)
+
+### Stockage des planches 
+![Stockage des planches](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockagedesplanchesaptraitementpawl.png)
+
+### Emplacements de Fabrication 
+![Emplacements de Fabrication](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/emplacementdefabricationpawl.png)
+
 
 ### Zones de Coupe
 
