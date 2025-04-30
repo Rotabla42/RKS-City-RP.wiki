@@ -152,23 +152,12 @@ DMC fournit de nombreux composants métalliques aux entreprises de la ville :
 | Caisse de Fer | 12 Lingots de fer | resell_box_iron |
 | Caisse d'Aluminium | 12 Lingots d'aluminium | resell_box_aluminium |
 | Caisse d'Acier | 12 Lingots d'acier | resell_box_steel |
-## Véhicules
 
 <div dir="ltr" align="center">
 
-| Nom du véhicule | Code | Photo |
-| --- | --- | --- |
-| Dumper | Dump | ![Dumper](https://i.imgur.com/1Uk12sy.png) |
-| Camion de transport | Phantom | ![Phantom](https://i.imgur.com/1Uk12sy.png) |
-| Foreuse mobile | Bulldozer | ![Bulldozer](https://i.imgur.com/1Uk12sy.png) |
-
-</div>
-
-## Les Objets
+## Les Objets bruts:
 
 <div dir="ltr" align="center">
-
-Objets bruts:
 
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
