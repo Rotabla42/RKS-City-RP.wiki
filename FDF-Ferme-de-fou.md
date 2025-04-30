@@ -175,7 +175,7 @@ Liste des jus à confectionner :
 
 ### Palettes
 Liste des palettes à revendre aux PNJ :
-| Palettes |
+
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
 | Palette de Légumes | Ils sont bien gros et bien mûrs ses légumes. | `vegetable_palette` |
@@ -204,39 +204,30 @@ Zone de livraison (bTarget sur le PNJ)
 
 Objets bruts:
 
+### Graines
+Liste des graines disponibles :
+| Graines |
 | Nom de L'objet | Description | Code admin |
-| --- | --- | --- |
-| Graines de maïs | Sert à planter du maïs | corn_seed |
-| Graines de tomates | Sert à planter des tomates | tomato_seed |
-| Graines de pommes de terre | Sert à planter des pommes de terre | potato_seed |
-| Graines de citrouille | Sert à planter des citrouilles | pumpkin_seed |
-| Graines de salade | Sert à planter de la salade | lettuce_seed |
-| Arrosoir | Pour arroser les plantations | watering_can |
-| Engrais bio | Accélère la croissance des plantations | organic_fertilizer |
-| Maïs | Récolté dans les champs | corn |
-| Tomate | Récoltée dans les champs | tomato |
-| Pomme de terre | Récoltée dans les champs | potato |
-| Citrouille | Récoltée dans les champs | pumpkin |
-| Salade | Récoltée dans les champs | lettuce |
-| Carotte | Récoltée dans les champs | carrot |
-| Pomme | Récoltée dans les vergers | apple |
-| Oignon | Récolté dans les champs | onion |
-| Concombre | Récolté dans les champs | cucumber |
-| Poivron | Récolté dans les champs | pepper |
+| --- |
+| Graine de pomme de terre | Le début d'une grande histoire de patate. | `potato_seed` |
+| Graine de tomate | L'ingrédient des tomates les plus savoureuses. | `tomato_seed` |
+| Graine de maïs | De quoi faire pousser des épis de bonheur. | `corn_seed` |
+| Graine de chou | Le secret d'une tête de chou croquante. | `cabage_seed` |
+| Graine de citrouille | Une future lanterne d'Halloween. | `pumpkin_seed` |
 
-Objets transformés :
-
+### Fruits et Légumes
+Liste des fruits et légumes récoltables :
+| Fruits et Légumes |
 | Nom de L'objet | Description | Code admin |
-| --- | --- | --- |
-| Jus de tomate frais | Produit à partir de 4 tomates | tomato_juice |
-| Jus de pomme bio | Produit à partir de 4 pommes | apple_juice |
-| Jus détox | Produit à partir de 4 carottes | detox_juice |
-| Smoothie énergisant | Produit à partir de 6 fruits mélangés | energy_smoothie |
-| Pot-au-feu végétarien | Plat préparé à base de légumes | vegetarian_stew |
-| Salade fraîcheur | Plat préparé à base de légumes frais | fresh_salad |
-| Soupe de citrouille | Plat préparé à base de citrouille | pumpkin_soup |
-| Chili végétarien | Plat préparé à base de maïs et légumes | vegetarian_chili |
-| Panier bio | Assortiment de produits frais | organic_basket |
+| --- |
+| Pomme fraîche | Tu veux une pomme ? | `apple` |
+| Orange fraîche | À peler, à déguster. | `orange` |
+| Citron fraîs | Idéal pour les cocktails. | `lemon` |
+| Pomme de terre fraîche | De quoi faire de belles frites. | `potato` |
+| Tomate fraîche | Très très juteuse. | `tomato` |
+| Maïs frais | Comme une envie de popcorn. | `corn` |
+| Chou frais | Il paraît que les enfants naissent dans les choux. | `cabage` |
+| Citrouille fraîche | On lui fait un sourire pour Halloween ? | `pumpkin_fresh` |
 
 </div>
 
