@@ -10,9 +10,9 @@
 
 ## Description de l'entreprise
 
-- La Ferme de Fou est une ferme 100% bio qui produit et transforme une grande variété de fruits et légumes.
-- L'entreprise est spécialisée dans les jus de fruits, les salades et les plats préparés à base de produits frais.
-- Elle partage avec Château Marius le marché de l'alimentation de qualité sur l'île, en se concentrant sur les produits végétaux.
+-YouNews est une entreprise de journalisme dynamique qui traite tous types de sujets d'actualité.
+-L'entreprise est spécialisée dans la production de reportages, d'articles et de contenus médiatiques pour informer le public.
+-Elle se démarque par son approche objective et sa couverture variée, offrant aux habitants de l'île une source d'information fiable et complète.
 
 ## Infrastructure
 
