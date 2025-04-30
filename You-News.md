@@ -10,9 +10,9 @@
 
 ## Description de l'entreprise
 
--YouNews est une entreprise de journalisme dynamique qui traite tous types de sujets d'actualité.
--L'entreprise est spécialisée dans la production de reportages, d'articles et de contenus médiatiques pour informer le public.
--Elle se démarque par son approche objective et sa couverture variée, offrant aux habitants de l'île une source d'information fiable et complète.
+- YouNews est une entreprise de journalisme dynamique qui traite tous types de sujets d'actualité.
+- L'entreprise est spécialisée dans la production de reportages, d'articles et de contenus médiatiques pour informer le public.
+- Elle se démarque par son approche objective et sa couverture variée, offrant aux habitants de l'île une source d'information fiable et complète.
 
 ## Infrastructure
 
