@@ -36,6 +36,12 @@ En construction
 ### Coffre du patron
 ![Coffre du patron](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrepatronpawl.png)
 
+### Coffre fort (Argent)
+![Coffre fort](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentpawl.png)
+
+### Vestiaires 
+![Vestiaires](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vestiairespawl.png)
+
 ### Zones de Coupe
 
 - Plusieurs zones de coupe sont disponibles à travers l'île.
