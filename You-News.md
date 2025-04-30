@@ -1,60 +1,52 @@
-# - Ferme de Fou
+# - You News
 
 <div dir="ltr" align="center">
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| ![Logo You News](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/you-news-Copie.webp) | ![Batiment Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentyou.png) | ![Localisation Ferme de Fou](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/emplacementcarte.png) |
+| <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/you-news-Copie.webp" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/batimentyou.png" width="250"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/emplacementcarte.png" width="250"> |
 
 </div>
 
-## Description de l'entreprise
+<div align="center">
+<h2>Description de l'entreprise</h2>
 
-- YouNews est une entreprise de journalisme dynamique qui traite tous types de sujets d'actualité.
-- L'entreprise est spécialisée dans la production de reportages, d'articles et de contenus médiatiques pour informer le public.
+- YouNews est une entreprise de journalisme dynamique qui traite tous types de sujets d'actualité.<br>
+- L'entreprise est spécialisée dans la production de reportages, d'articles et de contenus médiatiques pour informer le public.<br>
 - Elle se démarque par son approche objective et sa couverture variée, offrant aux habitants de l'île une source d'information fiable et complète.
-
-## Infrastructure
-
-<div dir="ltr" align="center">
-
-Arcade servant à la prise de service.
-
-![Arcade service](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeserviceyou.png)
-
-Vestiaire pour choisir votre tenue.
-
-![Vestiaire ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vestiaireyou.png)
-
-Frigos pour le stockage des différents jus et produits finis.
-
-![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigoyou.png)
-
-Shop d'entreprise.
-
-![Shop d'entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentrepriseyou.png)
-
-Coffre d'argent, servant à stocker l'argent des factures et ventes.
-
-![Coffre argent](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffred'argentyou.png)
-
-Coffre Patron, servant à stocker des items.
-
-![Coffre Patron](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrepatronyou.png)
-
-Coffre servant à stocker divers objets. (il est près du garage)
-
-![Coffre items](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/reservestockageyou.png)
-
 </div>
 
-## Structures hiérarchiques
+<div align="center">
+<h2>Infrastructure</h2>
+
+<h3>Arcade servant à la prise de service</h3>
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeserviceyou.png" width="400">
+
+<h3>Vestiaire pour choisir votre tenue</h3>
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vestiaireyou.png" width="400">
+
+<h3>Frigos pour le stockage des différents jus et produits finis</h3>
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigoyou.png" width="400">
+
+<h3>Shop d'entreprise</h3>
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentrepriseyou.png" width="400">
+
+<h3>Coffre d'argent, servant à stocker l'argent des factures et ventes</h3>
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffred'argentyou.png" width="400">
+
+<h3>Coffre Patron, servant à stocker des items</h3>
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrepatronyou.png" width="400">
+
+<h3>Coffre servant à stocker divers objets (il est près du garage)</h3>
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/reservestockageyou.png" width="400">
+</div>
+
+<div align="center">
+<h2>Structures hiérarchiques</h2>
 
 - Les grades sont fixés par le patron de l'entreprise, ainsi que les salaires correspondants.
 
-<div dir="ltr" align="center">
-
-**Liste des grades, du plus gradé au moins gradé :**
+<strong>Liste des grades, du plus gradé au moins gradé :</strong>
 
 | Grades |
 | --- |
@@ -66,43 +58,30 @@ Coffre servant à stocker divers objets. (il est près du garage)
 | Journaliste |
 | Chroniqueur |
 | Stagiaire |
-
 </div>
 
-### Le travail
+<div align="center">
+<h3>Le travail</h3>
 
+<h3>Le menu F3</h3>
 
-
-### Le menu F3
-
-- Via le menu F3 vous pouvez poser les items achetés dans le magasin d'entreprise pour préparer vos tournages.
+- Via le menu F3 vous pouvez poser les items achetés dans le magasin d'entreprise pour préparer vos tournages.<br>
 - Vous pouvez aussi y faire des annonces, elles apparaîtront au centre de l'écran des joueurs.
 
-
-![F3 menu](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3you.png)
-
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3you.png" width="400">
 </div>
 
+<div align="center">
+<h2>Livraisons de journaux</h2>
 
+- Lancez l'impression et la livraison de journaux (bTarget sur les bureaux)<br>
+- Une fois dans votre inventaire, utilisez les journaux pour obtenir votre itinéraire de livraison.
 
-
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/farmyou.png" width="400">
 </div>
 
-## Livraisons de journaux
-
-<div dir="ltr" align="center">
-
--Lancez l'impression et la livraison de journaux (bTarget sur les bureaux)
--Une fois dans votre inventaire, utilisez les journaux pour obtenir votre itinéraire de livraison.
-
-![Livraison ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/farmyou.png)
-
-
-</div>
-
-## Équipement Presse
-
-<div dir="ltr" align="center">
+<div align="center">
+<h2>Équipement Presse</h2>
 
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
@@ -116,18 +95,13 @@ Coffre servant à stocker divers objets. (il est près du garage)
 | Carte de presse | Multipass | `press_card` |
 | Microphone | Poupipou, il est l'heure de CHANTER ! | `microphone` |
 | Twitch News | Journal officiel du réseau Twitch. | `armor` |
-
-
 </div>
 
-## Véhicules
-
-<div dir="ltr" align="center">
+<div align="center">
+<h2>Véhicules</h2>
 
 | Nom du véhicule | Code | Photo |
 | --- | --- | --- |
-| Van | newsvan | ![Van](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vanyou.png) |
-| Hélico | frogger3 | ![Hélico](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/froggeryou.png) |
-
-
+| Van | `newsvan` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/vanyou.png" width="250"> |
+| Hélico | `frogger3` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/froggeryou.png" width="250"> |
 </div>
