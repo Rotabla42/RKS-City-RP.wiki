@@ -92,7 +92,8 @@ Coffre servant à stocker divers objets. (il est près du garage)
 
 <div dir="ltr" align="center">
 
-Lancez l'impression et la livraison de journaux (bTarget sur les bureaux)
+-Lancez l'impression et la livraison de journaux (bTarget sur les bureaux)
+-Une fois dans votre inventaire, utilisez les journaux pour obtenir votre itinéraire de livraison.
 
 ![Livraison ](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/farmyou.png)
 
