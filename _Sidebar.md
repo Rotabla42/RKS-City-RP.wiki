@@ -60,7 +60,7 @@
             </li>
             <li>
                 <a
-class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/DMC-DeMetal-Compagny">DMC DeMetal Compagny</a>
+class="sidebar-link" href="https://github.com/Rotabla42/RKS-City-RP/wiki/DMC-DeMetal-Company">DMC DeMetal Company</a>
             </li>
             <li>
                 <a
