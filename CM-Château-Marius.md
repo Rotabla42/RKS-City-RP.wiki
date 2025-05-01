@@ -176,7 +176,7 @@ Liste des items à confectionner avec le raisin. <br />
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 Zone de transformation des viandes (bTarget sur le meuble) <br>
-![Zone transformation viande](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisinemarius1.png)
+![Zone transformation viande](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisinemarius2.png)
 
 
 </div> <br><br>
