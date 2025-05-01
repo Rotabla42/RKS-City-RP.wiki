@@ -37,7 +37,7 @@ Frigo pour le stockage des différents Jus, Fromage, Lait etc.
 
 Shop d'entreprise.
 
-![Shop d'entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo3et4marius.png) <br>
+![Shop d'entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisemarius.png) <br>
 
 Coffre d’argent, servant à stocker l’argent des factures et ventes.
 
