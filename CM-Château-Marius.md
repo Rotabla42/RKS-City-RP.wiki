@@ -37,15 +37,19 @@ Frigo pour le stockage des différents Jus, Fromage, Lait etc.
 
 Shop d'entreprise.
 
-![Shop d'entreprise](https://i.imgur.com/KzBuPEg.png) <br>
+![Shop d'entreprise](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo3et4marius.png) <br>
 
 Coffre d’argent, servant à stocker l’argent des factures et ventes.
 
-![Coffre argent](https://i.imgur.com/bOtteQC.png) <br>
+![Coffre argent](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentmarius.png) <br>
+
+Coffre Patron servant à stocker divers objets.
+
+![Coffre Patron](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrestockagepatron.png) <br>
 
 Coffre servant à stocker divers objets.
 
-![Coffre items](https://i.imgur.com/NB5iEG0.png) <br>
+![Coffre items](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1marius.png) <br>
 
 </div> <br>
 
