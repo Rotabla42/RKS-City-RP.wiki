@@ -150,7 +150,7 @@
 - Une commande donne 10 caisses. On peut faire 5 commandes par jour.<br>
 
 <h4>Zone de commande des plats (bTarget sur la porte)</h4>
-<img src="https://i.imgur.com/uOABtCV.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/delperroplazamarius.png" width="400">
 
 <p>Lieu de commande des caisses : Au croisement de Bay City Avenue et Red Desert Avenue.</p>
 
@@ -168,7 +168,7 @@
 - L'export est limité à 1400 unités par jour.<br>
 
 <h4>Zone de revente (bTarget sur le PNJ)</h4>
-<img src="https://i.imgur.com/8FhfeSE.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/reventeportmarius.png" width="400">
 <img src="https://i.imgur.com/CsyGFMY.png" width="400">
 </div>
 
