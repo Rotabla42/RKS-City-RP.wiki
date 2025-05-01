@@ -25,13 +25,15 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-Ordinateur servant à la prise de service.
+Pointeuse servant à la prise de service.
 
-![Ordi service](https://i.imgur.com/Uw9KztA.png) <br>
+![Pointeuse](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservicemarius.png) <br>
 
 Frigo pour le stockage des différents Jus, Fromage, Lait etc.
 
-![Frigo](https://i.imgur.com/pEBalEe.jpeg) <br>
+![Frigo 1](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1et2marius.png) <br>
+
+![Frigo 2](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo3et4marius.png) <br>
 
 Shop d'entreprise.
 
