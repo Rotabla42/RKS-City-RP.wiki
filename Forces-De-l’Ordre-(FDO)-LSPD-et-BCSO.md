@@ -23,7 +23,7 @@
 
 ## Description des services publics
 
-- Le Los Santos Police Department (LSPD) et le Blaine County Sheriff’s Office (BCSO) sont les services de police de SOZ. <br>
+- Le Los Santos Police Department (LSPD) et le Blaine County Sheriff’s Office (BCSO) sont les services de police de RKS. <br>
 
 - Ils font appliquer la loi et la justice, mènent des enquêtes, protègent et servent la population de San Andreas.<br>
 
