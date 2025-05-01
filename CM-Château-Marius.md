@@ -71,10 +71,10 @@
 
 | Zone | Raisin | Icone |
 | --- | --- | --- |
-| Zone Rouge | Grappe de Cardinal | <img src="https://i.imgur.com/KYASHbl.png" width="120"> |
-| Zone Violet | Grappe de Muscat | <img src="https://i.imgur.com/X3SrcBa.png" width="120"> |
-| Zone Bleu | Grappe de Centennial | <img src="https://i.imgur.com/cJsXG3Q.png" width="120"> |
-| Zone Vert | Grappe de Chasselas | <img src="https://i.imgur.com/ykiKcXq.png" width="120"> |
+| Zone Rouge | Grappe de Cardinal | <img src="https://i.imgur.com/KYASHbl.png" width="50"> |
+| Zone Violet | Grappe de Muscat | <img src="https://i.imgur.com/X3SrcBa.png" width="50"> |
+| Zone Bleu | Grappe de Centennial | <img src="https://i.imgur.com/cJsXG3Q.png" width="50"> |
+| Zone Vert | Grappe de Chasselas | <img src="https://i.imgur.com/ykiKcXq.png" width="50"> |
 
 <h3>Le Lait</h3>
 
