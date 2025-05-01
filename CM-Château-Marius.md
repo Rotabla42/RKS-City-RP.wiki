@@ -133,7 +133,7 @@ Zone de récolte (bTarget sur la porte) <br>
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 Zone de transformation du lait (bTarget sur le meuble) <br>
-![Zone transformation lait](https://i.imgur.com/gkT8pgJ.png)
+![Zone transformation lait](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisinemarius1.png)
 
 Liste des items à confectionner avec le lait
 
@@ -155,7 +155,7 @@ Liste des items à confectionner avec le lait
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 Zone de transformation des jus (bTarget sur le meuble) <br>
-![Zone transformation raisin](https://i.imgur.com/wrBqQEl.png)
+![Zone transformation raisin](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisinemarius1.png)
 
 Liste des items à confectionner avec le raisin. <br />
 
@@ -176,7 +176,7 @@ Liste des items à confectionner avec le raisin. <br />
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 Zone de transformation des viandes (bTarget sur le meuble) <br>
-![Zone transformation viande](https://i.imgur.com/E7PbqIr.png)
+![Zone transformation viande](https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/cuisinemarius1.png)
 
 
 </div> <br><br>
