@@ -87,9 +87,9 @@
 
 | Items | Heures | Icone |
 | --- | --- | --- |
-| Lait entier | De minuit à 7h59 | <img src="https://i.imgur.com/k32MOu8.png" width="120"> |
-| Lait demi-écrémé | De 8h00 à 15h59 | <img src="https://i.imgur.com/meRuRrC.png" width="120"> |
-| Lait écrémé | De 16h00 à 23h59 | <img src="https://i.imgur.com/td2KTKL.png" width="120"> |
+| Lait entier | De minuit à 7h59 | <img src="https://i.imgur.com/k32MOu8.png" width="50"> |
+| Lait demi-écrémé | De 8h00 à 15h59 | <img src="https://i.imgur.com/meRuRrC.png" width="50"> |
+| Lait écrémé | De 16h00 à 23h59 | <img src="https://i.imgur.com/td2KTKL.png" width="50"> |
 </div>
 
 <div align="center">
