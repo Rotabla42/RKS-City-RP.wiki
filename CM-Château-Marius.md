@@ -23,8 +23,9 @@
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservicemarius.png" width="400">
 
 <h3>Frigo pour le stockage des différents Jus, Fromage, Lait etc.</h3>
+<h3>Frigo 1 & 2</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1et2marius.png" width="400">
-
+<h3>Frigo 3 & 4</h3>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo3et4marius.png" width="400">
 
 <h3>Shop d'entreprise</h3>
