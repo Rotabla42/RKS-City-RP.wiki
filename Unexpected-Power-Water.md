@@ -75,10 +75,10 @@
 
 | Zone | Raisin | Icone |
 | --- | --- | --- |
-| Zone Rouge | Grappe de Cardinal | <img src="https://i.imgur.com/KYASHbl.png" width="50"> |
-| Zone Violet | Grappe de Muscat | <img src="https://i.imgur.com/X3SrcBa.png" width="50"> |
-| Zone Bleu | Grappe de Centennial | <img src="https://i.imgur.com/cJsXG3Q.png" width="50"> |
-| Zone Vert | Grappe de Chasselas | <img src="https://i.imgur.com/ykiKcXq.png" width="50"> |
+| Zone Rouge | Cellule d'énergie Solaire | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_solar.webp" width="50"> |
+| Zone Violet | Cellule d'énergie Fosil | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_fossil.webp" width="50"> |
+| Zone Bleu | Cellule d'énergie Éolienne | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_wind.webp" width="50"> |
+| Zone Vert | Cellule d'énergie Hydrolique | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_hydro.webp" width="50"> |
 
 <h3>Le Lait</h3>
 
