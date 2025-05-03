@@ -48,12 +48,17 @@
 
 | Grades |
 | --- |
-| Patron |
-| Sous-Direction |
-| Cadres |
+| Patron(ne) |
+| Directeur Adjoint |
+| Chef Électricien |
 | Employés confirmés |
-| Employés |
-| Apprentis |
+| Électricien Expert |
+| Électricien Confirmé |
+| Électricien |
+| Apprenti |
+| Intérimaires |
+| Stagiaire |
+
 </div>
 
 <div align="center">
