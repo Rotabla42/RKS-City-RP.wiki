@@ -38,7 +38,7 @@ Coffre d'argent, servant à stocker l'argent des factures et ventes.
 
 Coffre servant à stocker divers objets. (il est près du garage)
 
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1fdf.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockageexterieurfdf.png" width="400">
 
 
 
