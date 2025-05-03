@@ -40,7 +40,7 @@ Coffre servant à stocker divers objets. (il est près du garage)
 
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockageexterieurfdf.png" width="400">
 
-
+</div>
 
 ## Structures hiérarchiques
 
