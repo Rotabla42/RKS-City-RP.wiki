@@ -86,10 +86,10 @@
 
 | Zone | Énergie | Icone |
 | --- | --- | --- |
-| Cayo | Cellule d'énergie Solaire | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_solar.webp" width="120"> |
-| Central Palmer-Taylor | Cellule d'énergie Fossile | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_fossil.webp" width="120"> |
-| Champ d'éolienne | Cellule d'énergie Éolienne | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_wind.webp" width="120"> |
-| Barrage | Cellule d'énergie Hydraulique | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_hydro.webp" width="120"> |
+| Cayo | Cellule d'énergie Solaire | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_solar.webp" width="100"> |
+| Central Palmer-Taylor | Cellule d'énergie Fossile | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_fossil.webp" width="100"> |
+| Champ d'éolienne | Cellule d'énergie Éolienne | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_wind.webp" width="100"> |
+| Barrage | Cellule d'énergie Hydraulique | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_hydro.webp" width="100"> |
 </div>
 
 <div align="center">
