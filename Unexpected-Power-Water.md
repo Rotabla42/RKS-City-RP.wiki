@@ -134,6 +134,6 @@
 
 | Nom du véhicule | Code | Photo |
 | --- | --- | --- |
-| Boxville | `boxville` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/boxvilleupw.png" width="250"> |
-| Brickade | `brickade1` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/brickade1upw.png" width="250"> |
+| Boxville | `boxville` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/boxvilleupw2.png" width="250"> |
+| Brickade | `brickade1` | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/brickade1upw2.png" width="250"> |
 </div>
