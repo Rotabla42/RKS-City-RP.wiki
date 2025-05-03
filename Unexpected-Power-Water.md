@@ -75,7 +75,7 @@
   <li>Afficher les emplacements de chargeurs : Pour les chargeurs de véhicules électriques (bornes de recharge)</li>
 </ul>
 
-<h3>La récolte d'énergie</h3>
+<h2>La récolte d'énergie</h2>
 
 - La récolte d'énergie se fait selon différentes zones.<br>
 - Aux points de récolte, les joueurs peuvent vérifier le taux de pollution.<br>
