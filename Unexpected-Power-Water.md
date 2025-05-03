@@ -75,10 +75,10 @@
 
 | Zone | Raisin | Icone |
 | --- | --- | --- |
-| Zone Rouge | Cellule d'énergie Solaire | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_solar.webp" width="50"> |
-| Zone Violet | Cellule d'énergie Fosil | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_fossil.webp" width="50"> |
-| Zone Bleu | Cellule d'énergie Éolienne | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_wind.webp" width="50"> |
-| Zone Vert | Cellule d'énergie Hydrolique | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_hydro.webp" width="50"> |
+| Cayo | Cellule d'énergie Solaire | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_solar.webp" width="50"> |
+| Central Palmer-Taylor | Cellule d'énergie Fosil | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_fossil.webp" width="50"> |
+| Champ d'éolienne | Cellule d'énergie Éolienne | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_wind.webp" width="50"> |
+| Barrage | Cellule d'énergie Hydrolique | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/energy_cell_hydro.webp" width="50"> |
 
 <h3>Le Lait</h3>
 
