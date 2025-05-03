@@ -20,25 +20,23 @@
 <h2>Infrastructure</h2>
 
 <h3>Pointeuse servant à la prise de service</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeservicemarius.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/prisedeserviceupw.png" width="400">
 
 <h3>Frigo pour le stockage des différents Jus, Fromage, Lait etc.</h3>
-<h3>Frigo 1 & 2</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1et2marius.png" width="400">
-<h3>Frigo 3 & 4</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo3et4marius.png" width="400">
+<h3>Frigo 1</h3>
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/frigo1upw.png" width="400">
 
 <h3>Shop d'entreprise</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/magasinentreprisemarius.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/shopentrepriseupw.png" width="400">
 
 <h3>Coffre d'argent, servant à stocker l'argent des factures et ventes</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffreargentmarius.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffred'argentupw.png" width="400">
 
 <h3>Coffre Patron servant à stocker divers objets</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrestockagepatron.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrepatronupw.png" width="400">
 
 <h3>Coffre servant à stocker divers objets</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/stockage1marius.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/coffrestockageupw.png" width="400">
 </div>
 
 <div align="center">
