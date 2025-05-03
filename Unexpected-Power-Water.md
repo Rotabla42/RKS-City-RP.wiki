@@ -104,7 +104,7 @@
   <li>Maintenance du réseau électrique</li>
 </ul>
 
-<h3>Points de revente d'énergie</h3>
+<h2>Points de revente d'énergie</h2>
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/reventeupwmap.png" width="400">
 <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/reventeupw.png" width="400">
 </div>
