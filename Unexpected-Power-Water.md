@@ -82,7 +82,7 @@
 - Plus le taux de pollution est élevé, plus les conditions climatiques changent, indiquant une trop forte consommation.<br>
 
 <h4>Lieux des différents points de récolte d'énergies (Éclair rouge sur la carte)</h4>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/recoltesolaireupw.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/recoltesolaireupw.png" width="600">
 
 | Zone | Énergie | Icone |
 | --- | --- | --- |
