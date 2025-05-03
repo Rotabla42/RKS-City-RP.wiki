@@ -105,8 +105,8 @@
 </ul>
 
 <h3>Points de revente d'énergie</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/pointrevente1upw.png" width="400">
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/pointrevente2upw.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/reventeupwmap.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/reventeupw.png" width="400">
 </div>
 
 <div align="center">
