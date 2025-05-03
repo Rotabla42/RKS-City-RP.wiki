@@ -101,7 +101,7 @@
 
 - La transformation se fait selon des recettes. Pour accéder à ces recettes, le joueur peut utiliser son menu F3 (lorsqu'il est en service).<br>
 
-<img src="https://i.imgur.com/sxntDj4.png" width="400">
+<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/f3upw.png" width="400">
 
 <h3>Fromage</h3>
 
