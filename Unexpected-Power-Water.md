@@ -116,9 +116,9 @@
 
 | Nom de L'objet | Description | Code admin |
 | --- | --- | --- |
-| Batterie de voiture | Pour remplacer les batteries des véhicules électriques | `elec_car_battery` |
-| Batterie portable | En cas de panne pour les véhicules électriques (équivalent du jerrycan) | `portable_battery` |
-| Borne électrique | À placer aux endroits prédéfinis pour recharger les véhicules | `charging_station` |
+| Batterie lithium-ion | Pour remplacer les batteries des véhicules électriques | `lithium_battery` |
+| Batterie Portable | En cas de panne pour les véhicules électriques (équivalent du jerrycan) | `car_portable_battery` |
+| Borne Électrique | À placer aux endroits prédéfinis pour recharger les véhicules | `car_charger` |
 
 <h3>Vente et Maintenance</h3>
 <ul align="left" style="display: inline-block; text-align: left;">
@@ -128,11 +128,6 @@
   <li>Installation de bornes de recharge</li>
 </ul>
 
-<h3>Équipements</h3>
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/equipement1upw.png" width="200">
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/equipement2upw.png" width="200">
-<img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/equipement3upw.png" width="200">
-</div>
 
 <div align="center">
 <h2>Vehicules</h2>
