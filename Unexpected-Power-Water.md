@@ -4,7 +4,7 @@
 
 | Logo | Bâtiment | Localisation |
 | --- | --- | --- |
-| <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/upw.webp" width="100"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/photobatimentmarius.png" width="350"> | <img src="https://i.imgur.com/V49BPnJ.png" width="250"> |
+| <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/upw.webp" width="100"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Batimentupw.png" width="350"> | <img src="https://r2.fivemanage.com/X6Stk1CvEnWklt91nfzS6/Localisationupw.png" width="250"> |
 
 </div>
 
